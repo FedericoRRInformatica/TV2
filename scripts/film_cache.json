@@ -181835,5 +181835,126 @@
       27
     ],
     "cached_at": "2026-11-28T08:47:13.755447"
+  },
+  "19610": {
+    "id": 19610,
+    "title": "È nata una stella",
+    "release_date": "1976-12-17",
+    "vote_average": 6.0,
+    "poster_path": "/jQBr1zgGWUtjpI6Tf3jngoVHQ0X.jpg",
+    "genre_ids": [
+      18,
+      10402,
+      10749
+    ],
+    "cached_at": "2026-11-29T08:30:45.622272"
+  },
+  "146304": {
+    "id": 146304,
+    "title": "The Best Man Holiday",
+    "release_date": "2013-11-15",
+    "vote_average": 6.503,
+    "poster_path": "/i4ecMHJQpclIEr4mh5uzjWr38GC.jpg",
+    "genre_ids": [
+      35
+    ],
+    "cached_at": "2026-11-29T08:30:45.625240"
+  },
+  "48282": {
+    "id": 48282,
+    "title": "Ecce Bombo",
+    "release_date": "1978-03-08",
+    "vote_average": 7.375,
+    "poster_path": "/c7t4aNyvRkLFVAE4XiPiY2U6RpP.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "cached_at": "2026-11-29T08:30:45.626309"
+  },
+  "64951": {
+    "id": 64951,
+    "title": "C'era un castello con 40 cani",
+    "release_date": "1990-01-05",
+    "vote_average": 6.8,
+    "poster_path": "/cLDJ7kZSUsj5v2Wb85y6O4k4pTW.jpg",
+    "genre_ids": [
+      10751,
+      35
+    ],
+    "cached_at": "2026-11-29T08:30:45.642077"
+  },
+  "1817736": {
+    "id": 1817736,
+    "title": "Fulmine, una renna speciale",
+    "release_date": "2026-11-27",
+    "vote_average": 0.0,
+    "poster_path": "/mdJruetfU43UKj1B3UgRdTJJSAn.jpg",
+    "genre_ids": [
+      16,
+      12,
+      35,
+      10751,
+      14
+    ],
+    "cached_at": "2026-11-29T08:30:45.643132"
+  },
+  "1211776": {
+    "id": 1211776,
+    "title": "Sangue vuole sangue",
+    "release_date": "2025-10-31",
+    "vote_average": 6.273,
+    "poster_path": "/6mtbVmbCTMojraQxiD7R5N6jDPr.jpg",
+    "genre_ids": [
+      53,
+      80,
+      18
+    ],
+    "cached_at": "2026-11-29T08:30:45.644020"
+  },
+  "1219620": {
+    "id": 1219620,
+    "title": "Tutto quello che resta di te",
+    "release_date": "2025-09-25",
+    "vote_average": 7.945,
+    "poster_path": "/uULTb4JpfgCIggFeidiYkx49gr0.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-11-29T08:30:45.695116"
+  },
+  "1708043": {
+    "id": 1708043,
+    "title": "Election Day",
+    "release_date": "2026-07-09",
+    "vote_average": 6.286,
+    "poster_path": "/lYndI3wlV6QD1HGuEVUihAUkBsi.jpg",
+    "genre_ids": [
+      35
+    ],
+    "cached_at": "2026-11-29T08:30:45.710557"
+  },
+  "1629051": {
+    "id": 1629051,
+    "title": "Never After Dark",
+    "release_date": "2026-06-05",
+    "vote_average": 6.881,
+    "poster_path": "/4rDgzOCBREeTaqZvTeFtEcnrju8.jpg",
+    "genre_ids": [
+      27
+    ],
+    "cached_at": "2026-11-29T08:30:46.194002"
+  },
+  "505570": {
+    "id": 505570,
+    "title": "Rimini",
+    "release_date": "2022-04-08",
+    "vote_average": 6.313,
+    "poster_path": "/wyaS0VivKaht856D345S2MAea3A.jpg",
+    "genre_ids": [
+      18,
+      10402
+    ],
+    "cached_at": "2026-11-29T08:30:46.301201"
   }
 }
