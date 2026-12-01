@@ -71013,5 +71013,19 @@
       18
     ],
     "cached_at": "2026-11-30T09:38:20.009190"
+  },
+  "294607": {
+    "id": 294607,
+    "name": "Trinity",
+    "original_name": "Trinity",
+    "first_air_date": "2026-12-01",
+    "vote_average": 5.286,
+    "poster_path": "/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
+    "genre_ids": [
+      18,
+      10768,
+      80
+    ],
+    "cached_at": "2026-12-01T17:10:39.923311"
   }
 }
