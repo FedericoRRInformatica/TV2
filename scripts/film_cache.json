@@ -181995,5 +181995,149 @@
       35
     ],
     "cached_at": "2026-11-30T09:40:00.327532"
+  },
+  "12554": {
+    "id": 12554,
+    "title": "Cittadino X",
+    "release_date": "1995-02-25",
+    "vote_average": 7.193,
+    "poster_path": "/boVeD5nthL8yWo03YzGRAlNwKO4.jpg",
+    "genre_ids": [
+      80,
+      18,
+      10770
+    ],
+    "cached_at": "2026-12-01T17:12:09.925386"
+  },
+  "1390382": {
+    "id": 1390382,
+    "title": "Coutures",
+    "release_date": "2026-02-18",
+    "vote_average": 6.3,
+    "poster_path": "/zN2hnZzj3DjJH2CzB76kDo1zYFu.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-01T17:12:09.933480"
+  },
+  "5951": {
+    "id": 5951,
+    "title": "Il club di Jane Austen",
+    "release_date": "2007-09-09",
+    "vote_average": 6.5,
+    "poster_path": "/5WSK7zO3nGhLPzrSJkoyccjII7x.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "cached_at": "2026-12-01T17:12:09.935215"
+  },
+  "1329016": {
+    "id": 1329016,
+    "title": "Tony - Diario di un giovane cuoco",
+    "release_date": "2026-08-07",
+    "vote_average": 7.25,
+    "poster_path": "/nJwhcJyoUipwf5TKf2mE460Tf98.jpg",
+    "genre_ids": [
+      18,
+      35
+    ],
+    "cached_at": "2026-12-01T17:12:09.940174"
+  },
+  "29698": {
+    "id": 29698,
+    "title": "Ratcatcher - Acchiappatopi",
+    "release_date": "1999-11-12",
+    "vote_average": 7.116,
+    "poster_path": "/dvrN33jql75Bd0I0i75oSJ9pXzX.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-01T17:12:09.941670"
+  },
+  "876619": {
+    "id": 876619,
+    "title": "Pantafa",
+    "release_date": "2023-03-30",
+    "vote_average": 4.5,
+    "poster_path": "/8m7L69h4i3lYoL7wT1laMJoKZcc.jpg",
+    "genre_ids": [
+      27
+    ],
+    "cached_at": "2026-12-01T17:12:09.962346"
+  },
+  "80585": {
+    "id": 80585,
+    "title": "Rock of Ages",
+    "release_date": "2012-06-13",
+    "vote_average": 6.194,
+    "poster_path": "/5Fv93yfJBbixkROvAn1GI1vi69c.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749,
+      10402
+    ],
+    "cached_at": "2026-12-01T17:12:09.979117"
+  },
+  "1300968": {
+    "id": 1300968,
+    "title": "Hunger Games - L'alba sulla mietitura",
+    "release_date": "2026-11-18",
+    "vote_average": 7.7,
+    "poster_path": "/uR1lZA2ET3gf7uGVgbRwSeSkEsU.jpg",
+    "genre_ids": [
+      878,
+      28,
+      12
+    ],
+    "cached_at": "2026-12-01T17:12:10.005927"
+  },
+  "14295": {
+    "id": 14295,
+    "title": "Conta su di me",
+    "release_date": "2000-03-03",
+    "vote_average": 6.881,
+    "poster_path": "/fVKJA4DGerlEeNe6v78fM1A1nCA.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-01T17:12:10.027177"
+  },
+  "776561": {
+    "id": 776561,
+    "title": "Strawberry Mansion - La casa di fragola",
+    "release_date": "2021-07-22",
+    "vote_average": 6.722,
+    "poster_path": "/xJtBlQIJaioDugwl5ZQbgrMRSi5.jpg",
+    "genre_ids": [
+      14,
+      878,
+      12
+    ],
+    "cached_at": "2026-12-01T17:12:10.453913"
+  },
+  "1255833": {
+    "id": 1255833,
+    "title": "Whalefall - Nella balena",
+    "release_date": "2026-10-14",
+    "vote_average": 6.7,
+    "poster_path": "/auhdhcoWhQzMovY2pa71BTgDAa7.jpg",
+    "genre_ids": [
+      53
+    ],
+    "cached_at": "2026-12-01T17:12:10.525243"
+  },
+  "61294": {
+    "id": 61294,
+    "title": "You and I",
+    "release_date": "2011-02-03",
+    "vote_average": 4.5,
+    "poster_path": "/ko6myqd7b1B5lKaF3axVm6l7Vd9.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "cached_at": "2026-12-01T17:12:10.960411"
   }
 }
