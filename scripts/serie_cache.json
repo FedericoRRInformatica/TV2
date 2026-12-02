@@ -71027,5 +71027,28 @@
       80
     ],
     "cached_at": "2026-12-01T17:10:39.923311"
+  },
+  "339424": {
+    "id": 339424,
+    "name": "177 Giorni. Il rapimento di Farouk",
+    "original_name": "177 Giorni. Il rapimento di Farouk",
+    "first_air_date": "2026-11-16",
+    "vote_average": 4.25,
+    "poster_path": "/q0cpOYpquQy19yE6npl3kqyYYkl.jpg",
+    "genre_ids": [],
+    "cached_at": "2026-12-02T22:33:03.593880"
+  },
+  "341091": {
+    "id": 341091,
+    "name": "Il capo perfetto",
+    "original_name": "Il capo perfetto",
+    "first_air_date": "2026-12-02",
+    "vote_average": 10.0,
+    "poster_path": "/81f5FIjw3pPHKwzdWyPQKElpPHb.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "cached_at": "2026-12-02T22:33:03.607479"
   }
 }
