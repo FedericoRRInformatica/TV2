@@ -182139,5 +182139,107 @@
       10749
     ],
     "cached_at": "2026-12-01T17:12:10.960411"
+  },
+  "1211442": {
+    "id": 1211442,
+    "title": "Rebuilding – Come l’acqua per il fuoco",
+    "release_date": "2025-11-14",
+    "vote_average": 6.55,
+    "poster_path": "/jBRtwR4m0CQRKrSyYT0NHhSKFlv.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-02T22:34:27.703520"
+  },
+  "1602570": {
+    "id": 1602570,
+    "title": "Walking Red Flag",
+    "release_date": "2026-02-13",
+    "vote_average": 0.0,
+    "poster_path": "/t0kyxEVgla3j4qhLHJwrgAUxng1.jpg",
+    "genre_ids": [
+      27,
+      35
+    ],
+    "cached_at": "2026-12-02T22:34:27.732811"
+  },
+  "870092": {
+    "id": 870092,
+    "title": "Greta e le favole vere",
+    "release_date": "2026-08-06",
+    "vote_average": 6.5,
+    "poster_path": "/cbviggp1WTZeijGuFKOoF6XYpsg.jpg",
+    "genre_ids": [
+      35,
+      10751
+    ],
+    "cached_at": "2026-12-02T22:34:27.732825"
+  },
+  "1567975": {
+    "id": 1567975,
+    "title": "an open field",
+    "release_date": "2025-11-16",
+    "vote_average": 8.0,
+    "poster_path": "/r8tKHGq3Vh2cl52vDeqdTt9SSqK.jpg",
+    "genre_ids": [
+      99
+    ],
+    "cached_at": "2026-12-02T22:34:27.733698"
+  },
+  "206563": {
+    "id": 206563,
+    "title": "Trash",
+    "release_date": "2014-10-09",
+    "vote_average": 7.132,
+    "poster_path": "/6GJyreDWg6n1FtO2AvKaWVBqDZc.jpg",
+    "genre_ids": [
+      12,
+      80,
+      18,
+      53,
+      9648
+    ],
+    "cached_at": "2026-12-02T22:34:27.739488"
+  },
+  "1588626": {
+    "id": 1588626,
+    "title": "In a Holidaze - Un Natale tutto da rifare",
+    "release_date": "2026-12-02",
+    "vote_average": 7.1,
+    "poster_path": "/9RxHuUiCCpBll6fUgjK92hJlfyY.jpg",
+    "genre_ids": [
+      10749,
+      35,
+      14
+    ],
+    "cached_at": "2026-12-02T22:34:27.743392"
+  },
+  "39180": {
+    "id": 39180,
+    "title": "Spot - Supercane anticrimine",
+    "release_date": "2001-03-02",
+    "vote_average": 6.111,
+    "poster_path": "/8nqKu5lOJgouudIzVUrOTYPQXEl.jpg",
+    "genre_ids": [
+      10751,
+      35,
+      28,
+      80
+    ],
+    "cached_at": "2026-12-02T22:34:27.749257"
+  },
+  "1137888": {
+    "id": 1137888,
+    "title": "Missione: salvare il Natale",
+    "release_date": "2026-12-02",
+    "vote_average": 6.533,
+    "poster_path": "/q7nc1JaoQTVAalPHcjS0nYNkYKZ.jpg",
+    "genre_ids": [
+      10751,
+      35,
+      28,
+      14
+    ],
+    "cached_at": "2026-12-02T22:34:27.750626"
   }
 }
