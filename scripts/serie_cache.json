@@ -71050,5 +71050,57 @@
       18
     ],
     "cached_at": "2026-12-02T22:33:03.607479"
+  },
+  "34891": {
+    "id": 34891,
+    "name": "Jake e i pirati dell'Isola che non c'è",
+    "original_name": "Jake and the Never Land Pirates",
+    "first_air_date": "2011-02-14",
+    "vote_average": 6.206,
+    "poster_path": "/A4ZWmGhrjaNb1UkgksZXESOxcG2.jpg",
+    "genre_ids": [
+      16,
+      10759,
+      10762
+    ],
+    "cached_at": "2026-12-04T01:53:04.140651"
+  },
+  "288672": {
+    "id": 288672,
+    "name": "Orgoglio e pregiudizio",
+    "original_name": "Pride and Prejudice",
+    "first_air_date": "2026-12-03",
+    "vote_average": 6.1,
+    "poster_path": "/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-04T01:53:04.140669"
+  },
+  "334379": {
+    "id": 334379,
+    "name": "Empress of Flames",
+    "original_name": "เพลิงพระนาง",
+    "first_air_date": "2026-12-03",
+    "vote_average": 7.0,
+    "poster_path": "/lGfdmmjT8HEVNhaXm1AvWLvdlii.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-04T01:53:04.142814"
+  },
+  "1777": {
+    "id": 1777,
+    "name": "Crescere, che fatica!",
+    "original_name": "Boy Meets World",
+    "first_air_date": "1993-09-24",
+    "vote_average": 8.274,
+    "poster_path": "/3SWdYetamCRwUWJ71NDhcGVDAH1.jpg",
+    "genre_ids": [
+      18,
+      35,
+      10751
+    ],
+    "cached_at": "2026-12-04T01:53:04.144555"
   }
 }
