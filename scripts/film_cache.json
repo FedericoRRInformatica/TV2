@@ -182241,5 +182241,69 @@
       14
     ],
     "cached_at": "2026-12-02T22:34:27.750626"
+  },
+  "11335": {
+    "id": 11335,
+    "title": "Popeye - Braccio di ferro",
+    "release_date": "1980-12-12",
+    "vote_average": 5.597,
+    "poster_path": "/w5GWaQ9t2bJElJxZCjoDjH6WeR3.jpg",
+    "genre_ids": [
+      28,
+      12,
+      35,
+      10751
+    ],
+    "cached_at": "2026-12-04T01:54:22.067450"
+  },
+  "5185": {
+    "id": 5185,
+    "title": "Vita privata di Sherlock Holmes",
+    "release_date": "1970-10-29",
+    "vote_average": 6.81,
+    "poster_path": "/a6GJrmflTNaG5Yh27HaTf35TgEJ.jpg",
+    "genre_ids": [
+      9648,
+      80,
+      35
+    ],
+    "cached_at": "2026-12-04T01:54:22.083576"
+  },
+  "1858589": {
+    "id": 1858589,
+    "title": "Foto di classe",
+    "release_date": "2026-01-25",
+    "vote_average": 0.0,
+    "poster_path": "/hjDTeZ4DyrFWVVRrVaiPVWrqKZa.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-04T01:54:22.087231"
+  },
+  "1591961": {
+    "id": 1591961,
+    "title": "My Crazy Feminist Girlfriend",
+    "release_date": "2026-12-03",
+    "vote_average": 8.0,
+    "poster_path": "/skIMvDKu43EQ6NcV6KXCClPllG7.jpg",
+    "genre_ids": [
+      10749,
+      35
+    ],
+    "cached_at": "2026-12-04T01:54:22.091011"
+  },
+  "1180814": {
+    "id": 1180814,
+    "title": "La magia del faro",
+    "release_date": "2023-11-17",
+    "vote_average": 6.0,
+    "poster_path": "/4sf9HTqqfvpeyy0lNH4PdwB72LN.jpg",
+    "genre_ids": [
+      10770,
+      35,
+      18,
+      10749
+    ],
+    "cached_at": "2026-12-04T01:54:22.097646"
   }
 }
