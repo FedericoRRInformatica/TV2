@@ -182305,5 +182305,324 @@
       10749
     ],
     "cached_at": "2026-12-04T01:54:22.097646"
+  },
+  "992117": {
+    "id": 992117,
+    "title": "Italia 1982, una storia azzurra",
+    "release_date": "2022-07-11",
+    "vote_average": 7.7,
+    "poster_path": "/lITIHDpOa60xjK3NVXMBaP8P8h.jpg",
+    "genre_ids": [
+      99
+    ],
+    "cached_at": "2026-12-05T08:54:56.157031"
+  },
+  "1519780": {
+    "id": 1519780,
+    "title": "Diario di una schiappa a Natale: Una vacanza da panico",
+    "release_date": "2026-12-04",
+    "vote_average": 4.8,
+    "poster_path": "/8ClQgRGDzK2KRuJPbIw9hXX6mk.jpg",
+    "genre_ids": [
+      16,
+      35,
+      10751
+    ],
+    "cached_at": "2026-12-05T08:54:56.160802"
+  },
+  "13542": {
+    "id": 13542,
+    "title": "Red Dust",
+    "release_date": "2004-01-11",
+    "vote_average": 5.8,
+    "poster_path": "/m8IfNtq4fJpOrLrxrW33s9oNAST.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-05T08:54:56.163073"
+  },
+  "1558049": {
+    "id": 1558049,
+    "title": "Ultimo schiaffo",
+    "release_date": "2026-01-08",
+    "vote_average": 7.2,
+    "poster_path": "/n2sbQqpS0e1C0YpIGdJ0C2CDQIB.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "cached_at": "2026-12-05T08:54:56.175169"
+  },
+  "328739": {
+    "id": 328739,
+    "title": "David and Goliath",
+    "release_date": "2015-03-13",
+    "vote_average": 5.8,
+    "poster_path": "/a8ZE7AJO1UchOGCLe2nLR61HOpN.jpg",
+    "genre_ids": [
+      28,
+      12,
+      18,
+      14
+    ],
+    "cached_at": "2026-12-05T08:54:56.176923"
+  },
+  "15019": {
+    "id": 15019,
+    "title": "2 Young 4 Me - Un fidanzato per mamma",
+    "release_date": "2007-05-11",
+    "vote_average": 5.831,
+    "poster_path": "/pX7jDxDJ0HJn7lFniiryAVGpabC.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749
+    ],
+    "cached_at": "2026-12-05T08:54:56.180670"
+  },
+  "1428766": {
+    "id": 1428766,
+    "title": "Penny Lane Is Dead",
+    "release_date": "2026-07-23",
+    "vote_average": 6.231,
+    "poster_path": "/bg5g4CeHKYLcC0lrNRhbv7mjnD8.jpg",
+    "genre_ids": [
+      35,
+      27,
+      53
+    ],
+    "cached_at": "2026-12-05T08:54:56.188269"
+  },
+  "10490": {
+    "id": 10490,
+    "title": "Bella da morire",
+    "release_date": "1999-07-16",
+    "vote_average": 6.474,
+    "poster_path": "/fkZ7gtyVafsNgBlZIhxn3oXZx07.jpg",
+    "genre_ids": [
+      35
+    ],
+    "cached_at": "2026-12-05T08:54:56.191542"
+  },
+  "14695": {
+    "id": 14695,
+    "title": "Havoc - Fuori controllo",
+    "release_date": "2005-10-16",
+    "vote_average": 5.294,
+    "poster_path": "/py2W7ZmPYNa0rLaeqlJ8Vl1xG2w.jpg",
+    "genre_ids": [
+      80,
+      18
+    ],
+    "cached_at": "2026-12-05T08:54:56.202202"
+  },
+  "129533": {
+    "id": 129533,
+    "title": "Barbie - La principessa e la popstar",
+    "release_date": "2012-09-13",
+    "vote_average": 7.156,
+    "poster_path": "/oTMdlGdcxsjJi13rL9XGGDn8hEL.jpg",
+    "genre_ids": [
+      10751,
+      16
+    ],
+    "cached_at": "2026-12-05T08:54:56.202215"
+  },
+  "10915": {
+    "id": 10915,
+    "title": "Un genio, due compari, un pollo",
+    "release_date": "1975-12-16",
+    "vote_average": 6.274,
+    "poster_path": "/yenl9sXr8xCt0KYcY0YBlgwEXz9.jpg",
+    "genre_ids": [
+      35,
+      37
+    ],
+    "cached_at": "2026-12-05T08:54:56.202221"
+  },
+  "51333": {
+    "id": 51333,
+    "title": "Pene d'amor perdute",
+    "release_date": "2000-03-31",
+    "vote_average": 5.598,
+    "poster_path": "/5FpbgHLcDXligf80kFn0U3x2B3U.jpg",
+    "genre_ids": [
+      35,
+      10402,
+      10749
+    ],
+    "cached_at": "2026-12-05T08:54:56.206954"
+  },
+  "72087": {
+    "id": 72087,
+    "title": "Sfida per la vittoria",
+    "release_date": "2000-05-03",
+    "vote_average": 5.7,
+    "poster_path": "/ea4fdo2y6EIeVLr84TmLcIr6K86.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-05T08:54:56.223704"
+  },
+  "54164": {
+    "id": 54164,
+    "title": "...E poi lo chiamarono il magnifico",
+    "release_date": "1972-09-28",
+    "vote_average": 6.582,
+    "poster_path": "/zJy9Z33gU2sYzeH0HlhVsjimvcg.jpg",
+    "genre_ids": [
+      35,
+      37,
+      28
+    ],
+    "cached_at": "2026-12-05T08:54:56.238593"
+  },
+  "6609": {
+    "id": 6609,
+    "title": "Keoma",
+    "release_date": "1976-11-25",
+    "vote_average": 6.8,
+    "poster_path": "/rZBClw14g7Ba4GDNR3PhFyIEgyv.jpg",
+    "genre_ids": [
+      37,
+      28,
+      18
+    ],
+    "cached_at": "2026-12-05T08:54:56.250436"
+  },
+  "1379537": {
+    "id": 1379537,
+    "title": "The Gallerist",
+    "release_date": "2026-12-04",
+    "vote_average": 6.9,
+    "poster_path": "/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "cached_at": "2026-12-05T08:54:56.264959"
+  },
+  "1036832": {
+    "id": 1036832,
+    "title": "Napoli magica",
+    "release_date": "2022-12-05",
+    "vote_average": 6.0,
+    "poster_path": "/4x1wcTCcOQbfoUN9XWn2O0mvv9j.jpg",
+    "genre_ids": [
+      99
+    ],
+    "cached_at": "2026-12-05T08:54:56.560486"
+  },
+  "23908": {
+    "id": 23908,
+    "title": "Vicino alla fine",
+    "release_date": "1992-04-24",
+    "vote_average": 6.5,
+    "poster_path": "/uDPvA6oQDaKDf3c71xcxKuqOGo4.jpg",
+    "genre_ids": [
+      18,
+      10752,
+      36
+    ],
+    "cached_at": "2026-12-05T08:54:56.709261"
+  },
+  "46567": {
+    "id": 46567,
+    "title": "Si può fare… amigo",
+    "release_date": "1972-03-31",
+    "vote_average": 5.851,
+    "poster_path": "/XIqw51L3UOmVafN6XBVVcCWCRM.jpg",
+    "genre_ids": [
+      35,
+      37
+    ],
+    "cached_at": "2026-12-05T08:54:57.004333"
+  },
+  "1476989": {
+    "id": 1476989,
+    "title": "Salvando Bella",
+    "release_date": "2026-02-19",
+    "vote_average": 4.8,
+    "poster_path": "/3o6YkIcJvncIuEAj1DN1V6IZMBP.jpg",
+    "genre_ids": [
+      10752,
+      36,
+      18
+    ],
+    "cached_at": "2026-12-05T08:54:57.190997"
+  },
+  "37667": {
+    "id": 37667,
+    "title": "Captives - prigionieri",
+    "release_date": "1994-05-03",
+    "vote_average": 5.778,
+    "poster_path": "/7rOOxUNrTLZMT6KAdBd8WMnElsd.jpg",
+    "genre_ids": [
+      18,
+      53,
+      9648,
+      10749
+    ],
+    "cached_at": "2026-12-05T08:54:57.306483"
+  },
+  "606227": {
+    "id": 606227,
+    "title": "Dolcissime",
+    "release_date": "2019-08-01",
+    "vote_average": 5.5,
+    "poster_path": "/1HQitZg6VxCnaPj6b3nldypwqaR.jpg",
+    "genre_ids": [
+      18,
+      35
+    ],
+    "cached_at": "2026-12-05T08:54:57.792681"
+  },
+  "10534": {
+    "id": 10534,
+    "title": "L'Albatross - Oltre la tempesta",
+    "release_date": "1996-02-02",
+    "vote_average": 6.274,
+    "poster_path": "/qhC4pNrubk6vDNJbKBo9diAXioA.jpg",
+    "genre_ids": [
+      18,
+      12
+    ],
+    "cached_at": "2026-12-05T08:54:58.083979"
+  },
+  "1716604": {
+    "id": 1716604,
+    "title": "La Famiglia Proud - Wizmas",
+    "release_date": "2026-11-14",
+    "vote_average": 5.65,
+    "poster_path": "/11wLgcyi1712tk891oqT1SblmAY.jpg",
+    "genre_ids": [
+      16,
+      35,
+      10402,
+      10770
+    ],
+    "cached_at": "2026-12-05T08:54:58.288102"
+  },
+  "641960": {
+    "id": 641960,
+    "title": "Quattro buone giornate",
+    "release_date": "2021-04-30",
+    "vote_average": 6.8,
+    "poster_path": "/1X5oMTZtARTbIfvsY6lGZ0Cw6K7.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-05T08:54:58.381894"
+  },
+  "294207": {
+    "id": 294207,
+    "title": "Anche se volessi lavorare, che faccio?",
+    "release_date": "1972-04-28",
+    "vote_average": 6.4,
+    "poster_path": "/nDsSi6KMC9WZ0eZ8FeG22RhMIaa.jpg",
+    "genre_ids": [
+      35
+    ],
+    "cached_at": "2026-12-05T08:54:58.414807"
   }
 }
