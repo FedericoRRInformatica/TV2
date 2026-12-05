@@ -71102,5 +71102,18 @@
       10751
     ],
     "cached_at": "2026-12-04T01:53:04.144555"
+  },
+  "76692": {
+    "id": 76692,
+    "name": "Caterina la Grande",
+    "original_name": "Catherine the Great",
+    "first_air_date": "2019-10-03",
+    "vote_average": 6.7,
+    "poster_path": "/t6g5Pagrod12SKItLe29SuSx9zZ.jpg",
+    "genre_ids": [
+      18,
+      10768
+    ],
+    "cached_at": "2026-12-05T08:53:59.743461"
   }
 }
