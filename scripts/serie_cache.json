@@ -71115,5 +71115,82 @@
       10768
     ],
     "cached_at": "2026-12-05T08:53:59.743461"
+  },
+  "332649": {
+    "id": 332649,
+    "name": "Shadows of the Ten Ninja",
+    "original_name": "真田十勇士 SHADOWS OF THE TEN NINJA",
+    "first_air_date": "2026-10-23",
+    "vote_average": 5.5,
+    "poster_path": "/qGyypl0Kkk7GkZPVUSrEOLEOo1B.jpg",
+    "genre_ids": [
+      10759,
+      10768
+    ],
+    "cached_at": "2026-12-06T08:40:18.788709"
+  },
+  "258862": {
+    "id": 258862,
+    "name": "La sacra reliquia",
+    "original_name": "신의 구슬",
+    "first_air_date": "2026-12-05",
+    "vote_average": 7.3,
+    "poster_path": "/tBuaSpNvlRcHXbL5GonERovEFxR.jpg",
+    "genre_ids": [
+      18,
+      10759
+    ],
+    "cached_at": "2026-12-06T08:40:18.789653"
+  },
+  "328128": {
+    "id": 328128,
+    "name": "Seveso: il disastro della diossina",
+    "original_name": "Seveso: il disastro della diossina",
+    "first_air_date": "2026-12-04",
+    "vote_average": 0.0,
+    "poster_path": "/liRisI2mW9eIz9V9TYb5yjpRHt9.jpg",
+    "genre_ids": [
+      18,
+      99
+    ],
+    "cached_at": "2026-12-06T08:40:18.791506"
+  },
+  "1992": {
+    "id": 1992,
+    "name": "Star Trek - La serie animata",
+    "original_name": "Star Trek",
+    "first_air_date": "1973-09-08",
+    "vote_average": 6.822,
+    "poster_path": "/kvWG0bsLVQt23gZO6DI1mPosLxZ.jpg",
+    "genre_ids": [
+      16,
+      18,
+      10765
+    ],
+    "cached_at": "2026-12-06T08:40:18.794912"
+  },
+  "318312": {
+    "id": 318312,
+    "name": "Tommy & Tuppence",
+    "original_name": "Tommy & Tuppence",
+    "first_air_date": "2026-09-15",
+    "vote_average": 5.0,
+    "poster_path": "/yotuQ5vEjtLdT3YeYVpmsg8UD6k.jpg",
+    "genre_ids": [
+      9648
+    ],
+    "cached_at": "2026-12-06T08:40:18.796200"
+  },
+  "340784": {
+    "id": 340784,
+    "name": "The Jigsaw Puzzle Murder",
+    "original_name": "The Jigsaw Puzzle Murder",
+    "first_air_date": "2026-11-12",
+    "vote_average": 6.0,
+    "poster_path": "/daHxl9tdlu4pRWCqDdXiQPi6Uzi.jpg",
+    "genre_ids": [
+      99
+    ],
+    "cached_at": "2026-12-06T08:40:18.797166"
   }
 }
