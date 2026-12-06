@@ -182624,5 +182624,41 @@
       35
     ],
     "cached_at": "2026-12-05T08:54:58.414807"
+  },
+  "1361244": {
+    "id": 1361244,
+    "title": "Un libro sotto l'albero",
+    "release_date": "2024-11-21",
+    "vote_average": 6.577,
+    "poster_path": "/nP3Azz2qIKoWqJElHbYq8J3s0Pa.jpg",
+    "genre_ids": [
+      10770,
+      10749
+    ],
+    "cached_at": "2026-12-06T08:41:29.336163"
+  },
+  "12219": {
+    "id": 12219,
+    "title": "La parola ai giurati",
+    "release_date": "1997-08-17",
+    "vote_average": 7.7,
+    "poster_path": "/zI1x9Kx2YgqfcM0cxrigw0uTrza.jpg",
+    "genre_ids": [
+      18,
+      10770
+    ],
+    "cached_at": "2026-12-06T08:41:29.339039"
+  },
+  "4518": {
+    "id": 4518,
+    "title": "Elizabeth",
+    "release_date": "1998-09-13",
+    "vote_average": 7.163,
+    "poster_path": "/k282GbFgjtEDpgLHXEJixLEYFzn.jpg",
+    "genre_ids": [
+      18,
+      36
+    ],
+    "cached_at": "2026-12-06T08:41:29.340587"
   }
 }
