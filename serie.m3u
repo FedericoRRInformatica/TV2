@@ -1,5 +1,5 @@
 #EXTM3U
-#PLAYLIST:Serie TV VixSrc (126939 Episodi)
+#PLAYLIST:Serie TV VixSrc (126952 Episodi)
 
 
 # Popolari
@@ -63,6 +63,8 @@ https://vixsrc.to/tv/81723/4/3?lang=it/series/
 https://vixsrc.to/tv/81723/4/4?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/4zXlBCc1rNTDtrfMCBFIGKWlwnC.jpg" group-title="SerieTV - Popolari",The Gilded Age S04 E05
 https://vixsrc.to/tv/81723/4/5?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/4zXlBCc1rNTDtrfMCBFIGKWlwnC.jpg" group-title="SerieTV - Popolari",The Gilded Age S04 E06
+https://vixsrc.to/tv/81723/4/6?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/qUdlsQeJlInEfCD10pAWBO9W0Qb.jpg" group-title="SerieTV - Popolari",Il Signore degli Anelli: Gli Anelli del Potere S01 E01
 https://vixsrc.to/tv/84773/1/1?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/qUdlsQeJlInEfCD10pAWBO9W0Qb.jpg" group-title="SerieTV - Popolari",Il Signore degli Anelli: Gli Anelli del Potere S01 E02
@@ -9141,8 +9143,6 @@ https://vixsrc.to/tv/245026/3/2?lang=it/series/
 https://vixsrc.to/tv/245026/3/3?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/u3yaRVwIJa8zD8WrNYZKIeMmzM9.jpg" group-title="SerieTV - Più Votate",I maghi di Waverly: Ritorno a  Waverly Place S03 E04
 https://vixsrc.to/tv/245026/3/4?lang=it/series/
-#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/lpfrgfomX8uNFxv4VaEzvJGs9TK.jpg" group-title="SerieTV - Più Votate",The Amazing Digital Circus S01 E09
-https://vixsrc.to/tv/261145/1/9?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/o8h8BJz85BNI6g6ty47jbpEDAiK.jpg" group-title="SerieTV - Più Votate",Una pessima madre ideale S01 E01
 https://vixsrc.to/tv/214999/1/1?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/o8h8BJz85BNI6g6ty47jbpEDAiK.jpg" group-title="SerieTV - Più Votate",Una pessima madre ideale S01 E02
@@ -9415,6 +9415,8 @@ https://vixsrc.to/tv/85077/6/3?lang=it/series/
 https://vixsrc.to/tv/85077/6/4?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2pnZWHg9E34LLwLBLYUPLdZwer8.jpg" group-title="SerieTV - Più Votate",The Chosen S06 E05
 https://vixsrc.to/tv/85077/6/5?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2pnZWHg9E34LLwLBLYUPLdZwer8.jpg" group-title="SerieTV - Più Votate",The Chosen S06 E06
+https://vixsrc.to/tv/85077/6/6?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/hlLXt2tOPT6RRnjiUmoxyG1LTFi.jpg" group-title="SerieTV - Più Votate",Chernobyl S01 E01
 https://vixsrc.to/tv/87108/1/1?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/hlLXt2tOPT6RRnjiUmoxyG1LTFi.jpg" group-title="SerieTV - Più Votate",Chernobyl S01 E02
@@ -10141,10 +10143,38 @@ https://vixsrc.to/tv/1398/6/19?lang=it/series/
 https://vixsrc.to/tv/1398/6/20?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/7tsJV3jjjGr70eh3WSOLXj8Z65A.jpg" group-title="SerieTV - Più Votate",I Soprano S06 E21
 https://vixsrc.to/tv/1398/6/21?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/nOGArjE0WMkzY2GW1taJm8l9gxD.jpg" group-title="SerieTV - Più Votate",Cosmo S01 E01
+https://vixsrc.to/tv/1430/1/1?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/nOGArjE0WMkzY2GW1taJm8l9gxD.jpg" group-title="SerieTV - Più Votate",Cosmo S01 E02
+https://vixsrc.to/tv/1430/1/2?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/nOGArjE0WMkzY2GW1taJm8l9gxD.jpg" group-title="SerieTV - Più Votate",Cosmo S01 E03
+https://vixsrc.to/tv/1430/1/3?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/nOGArjE0WMkzY2GW1taJm8l9gxD.jpg" group-title="SerieTV - Più Votate",Cosmo S01 E04
+https://vixsrc.to/tv/1430/1/4?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/nOGArjE0WMkzY2GW1taJm8l9gxD.jpg" group-title="SerieTV - Più Votate",Cosmo S01 E05
+https://vixsrc.to/tv/1430/1/5?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/nOGArjE0WMkzY2GW1taJm8l9gxD.jpg" group-title="SerieTV - Più Votate",Cosmo S01 E06
+https://vixsrc.to/tv/1430/1/6?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/nOGArjE0WMkzY2GW1taJm8l9gxD.jpg" group-title="SerieTV - Più Votate",Cosmo S01 E07
+https://vixsrc.to/tv/1430/1/7?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/nOGArjE0WMkzY2GW1taJm8l9gxD.jpg" group-title="SerieTV - Più Votate",Cosmo S01 E08
+https://vixsrc.to/tv/1430/1/8?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/nOGArjE0WMkzY2GW1taJm8l9gxD.jpg" group-title="SerieTV - Più Votate",Cosmo S01 E09
+https://vixsrc.to/tv/1430/1/9?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/nOGArjE0WMkzY2GW1taJm8l9gxD.jpg" group-title="SerieTV - Più Votate",Cosmo S01 E10
+https://vixsrc.to/tv/1430/1/10?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/nOGArjE0WMkzY2GW1taJm8l9gxD.jpg" group-title="SerieTV - Più Votate",Cosmo S01 E11
+https://vixsrc.to/tv/1430/1/11?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/nOGArjE0WMkzY2GW1taJm8l9gxD.jpg" group-title="SerieTV - Più Votate",Cosmo S01 E12
+https://vixsrc.to/tv/1430/1/12?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/nOGArjE0WMkzY2GW1taJm8l9gxD.jpg" group-title="SerieTV - Più Votate",Cosmo S01 E13
+https://vixsrc.to/tv/1430/1/13?lang=it/series/
 
 # Action & Adventure
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/tBuaSpNvlRcHXbL5GonERovEFxR.jpg" group-title="SerieTV - Action & Adventure",La sacra reliquia S01 E01
 https://vixsrc.to/tv/258862/1/1?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/tBuaSpNvlRcHXbL5GonERovEFxR.jpg" group-title="SerieTV - Action & Adventure",La sacra reliquia S01 E02
+https://vixsrc.to/tv/258862/1/2?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/cuk89BAhoyDKCByq7tyJHv5Wa8W.jpg" group-title="SerieTV - Action & Adventure",12 12 12 S01 E01
 https://vixsrc.to/tv/254630/1/1?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/cuk89BAhoyDKCByq7tyJHv5Wa8W.jpg" group-title="SerieTV - Action & Adventure",12 12 12 S01 E02
@@ -23119,6 +23149,8 @@ https://vixsrc.to/tv/85077/6/3?lang=it/series/
 https://vixsrc.to/tv/85077/6/4?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2pnZWHg9E34LLwLBLYUPLdZwer8.jpg" group-title="SerieTV - Action & Adventure",The Chosen S06 E05
 https://vixsrc.to/tv/85077/6/5?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2pnZWHg9E34LLwLBLYUPLdZwer8.jpg" group-title="SerieTV - Action & Adventure",The Chosen S06 E06
+https://vixsrc.to/tv/85077/6/6?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/d27fZpY8jSZDOs1k0JCL0RY0b94.jpg" group-title="SerieTV - Action & Adventure",Black Summer S01 E01
 https://vixsrc.to/tv/88052/1/1?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/d27fZpY8jSZDOs1k0JCL0RY0b94.jpg" group-title="SerieTV - Action & Adventure",Black Summer S01 E02
@@ -93615,6 +93647,8 @@ https://vixsrc.to/tv/310209/1/3?lang=it/series/
 https://vixsrc.to/tv/341164/1/1?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/rWqhULNvOmIBHZymAPce2SlRr2T.jpg" group-title="SerieTV - Commedia",Oobah: Scams for a Better Tomorrow S01 E02
 https://vixsrc.to/tv/341164/1/2?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/rWqhULNvOmIBHZymAPce2SlRr2T.jpg" group-title="SerieTV - Commedia",Oobah: Scams for a Better Tomorrow S01 E03
+https://vixsrc.to/tv/341164/1/3?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/eX6E7u6AicwNsMAZ2lm8zFM8lz2.jpg" group-title="SerieTV - Commedia",Vienna Game S01 E01
 https://vixsrc.to/tv/288120/1/1?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/eX6E7u6AicwNsMAZ2lm8zFM8lz2.jpg" group-title="SerieTV - Commedia",Vienna Game S01 E02
@@ -238475,10 +238509,16 @@ https://vixsrc.to/tv/328128/1/3?lang=it/series/
 https://vixsrc.to/tv/341164/1/1?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/rWqhULNvOmIBHZymAPce2SlRr2T.jpg" group-title="SerieTV - Documentario",Oobah: Scams for a Better Tomorrow S01 E02
 https://vixsrc.to/tv/341164/1/2?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/rWqhULNvOmIBHZymAPce2SlRr2T.jpg" group-title="SerieTV - Documentario",Oobah: Scams for a Better Tomorrow S01 E03
+https://vixsrc.to/tv/341164/1/3?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/zSrsB8xxvTHGCy4Q4ci5FDxipna.jpg" group-title="SerieTV - Documentario",Melania, la serie S01 E01
 https://vixsrc.to/tv/314131/1/1?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/zSrsB8xxvTHGCy4Q4ci5FDxipna.jpg" group-title="SerieTV - Documentario",Melania, la serie S01 E02
 https://vixsrc.to/tv/314131/1/2?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/daHxl9tdlu4pRWCqDdXiQPi6Uzi.jpg" group-title="SerieTV - Documentario",The Jigsaw Puzzle Murder S01 E01
+https://vixsrc.to/tv/340784/1/1?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/daHxl9tdlu4pRWCqDdXiQPi6Uzi.jpg" group-title="SerieTV - Documentario",The Jigsaw Puzzle Murder S01 E02
+https://vixsrc.to/tv/340784/1/2?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/zrrRRvavkLQupkC6aEkdA8sX4E8.jpg" group-title="SerieTV - Documentario",Cunk on Cinema S01 E01
 https://vixsrc.to/tv/335981/1/1?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/zrrRRvavkLQupkC6aEkdA8sX4E8.jpg" group-title="SerieTV - Documentario",Cunk on Cinema S01 E02
@@ -238491,10 +238531,6 @@ https://vixsrc.to/tv/335981/1/4?lang=it/series/
 https://vixsrc.to/tv/335981/1/5?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/zrrRRvavkLQupkC6aEkdA8sX4E8.jpg" group-title="SerieTV - Documentario",Cunk on Cinema S01 E06
 https://vixsrc.to/tv/335981/1/6?lang=it/series/
-#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/daHxl9tdlu4pRWCqDdXiQPi6Uzi.jpg" group-title="SerieTV - Documentario",The Jigsaw Puzzle Murder S01 E01
-https://vixsrc.to/tv/340784/1/1?lang=it/series/
-#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/daHxl9tdlu4pRWCqDdXiQPi6Uzi.jpg" group-title="SerieTV - Documentario",The Jigsaw Puzzle Murder S01 E02
-https://vixsrc.to/tv/340784/1/2?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/6Z0VtU59tMTfJZuBdnRkhdcOz87.jpg" group-title="SerieTV - Documentario",Awkwafina: Una chef improbabile S01 E01
 https://vixsrc.to/tv/306179/1/1?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/6Z0VtU59tMTfJZuBdnRkhdcOz87.jpg" group-title="SerieTV - Documentario",Awkwafina: Una chef improbabile S01 E02
@@ -240133,10 +240169,26 @@ https://vixsrc.to/tv/261102/4/1?lang=it/series/
 https://vixsrc.to/tv/261102/4/3?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2jUolSAuIDcA5ilnX8aaeDKHEjf.jpg" group-title="SerieTV - Documentario",La vita segreta delle mogli Mormoni S04 E05
 https://vixsrc.to/tv/261102/4/5?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2jUolSAuIDcA5ilnX8aaeDKHEjf.jpg" group-title="SerieTV - Documentario",La vita segreta delle mogli Mormoni S04 E06
+https://vixsrc.to/tv/261102/4/6?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2jUolSAuIDcA5ilnX8aaeDKHEjf.jpg" group-title="SerieTV - Documentario",La vita segreta delle mogli Mormoni S04 E07
 https://vixsrc.to/tv/261102/4/7?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2jUolSAuIDcA5ilnX8aaeDKHEjf.jpg" group-title="SerieTV - Documentario",La vita segreta delle mogli Mormoni S04 E08
+https://vixsrc.to/tv/261102/4/8?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2jUolSAuIDcA5ilnX8aaeDKHEjf.jpg" group-title="SerieTV - Documentario",La vita segreta delle mogli Mormoni S04 E09
 https://vixsrc.to/tv/261102/4/9?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2jUolSAuIDcA5ilnX8aaeDKHEjf.jpg" group-title="SerieTV - Documentario",La vita segreta delle mogli Mormoni S04 E10
+https://vixsrc.to/tv/261102/4/10?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2jUolSAuIDcA5ilnX8aaeDKHEjf.jpg" group-title="SerieTV - Documentario",La vita segreta delle mogli Mormoni S05 E01
+https://vixsrc.to/tv/261102/5/1?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2jUolSAuIDcA5ilnX8aaeDKHEjf.jpg" group-title="SerieTV - Documentario",La vita segreta delle mogli Mormoni S05 E02
+https://vixsrc.to/tv/261102/5/2?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2jUolSAuIDcA5ilnX8aaeDKHEjf.jpg" group-title="SerieTV - Documentario",La vita segreta delle mogli Mormoni S05 E03
+https://vixsrc.to/tv/261102/5/3?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2jUolSAuIDcA5ilnX8aaeDKHEjf.jpg" group-title="SerieTV - Documentario",La vita segreta delle mogli Mormoni S05 E04
+https://vixsrc.to/tv/261102/5/4?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2jUolSAuIDcA5ilnX8aaeDKHEjf.jpg" group-title="SerieTV - Documentario",La vita segreta delle mogli Mormoni S05 E05
+https://vixsrc.to/tv/261102/5/5?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/xw9zbZX5HmEHSTr769oiuHzND9X.jpg" group-title="SerieTV - Documentario",El portal: i segreti oscuri di Zona Divas S01 E01
 https://vixsrc.to/tv/262418/1/1?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/xw9zbZX5HmEHSTr769oiuHzND9X.jpg" group-title="SerieTV - Documentario",El portal: i segreti oscuri di Zona Divas S01 E02
@@ -250537,6 +250589,8 @@ https://vixsrc.to/tv/1430/1/13?lang=it/series/
 # Dramma
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/tBuaSpNvlRcHXbL5GonERovEFxR.jpg" group-title="SerieTV - Dramma",La sacra reliquia S01 E01
 https://vixsrc.to/tv/258862/1/1?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/tBuaSpNvlRcHXbL5GonERovEFxR.jpg" group-title="SerieTV - Dramma",La sacra reliquia S01 E02
+https://vixsrc.to/tv/258862/1/2?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/liRisI2mW9eIz9V9TYb5yjpRHt9.jpg" group-title="SerieTV - Dramma",Seveso: il disastro della diossina S01 E01
 https://vixsrc.to/tv/328128/1/1?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/liRisI2mW9eIz9V9TYb5yjpRHt9.jpg" group-title="SerieTV - Dramma",Seveso: il disastro della diossina S01 E02
@@ -253473,6 +253527,8 @@ https://vixsrc.to/tv/290856/2/6?lang=it/series/
 https://vixsrc.to/tv/290856/2/7?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/53zfAh8EAUaKYbKhCS7Nf3IvvQm.jpg" group-title="SerieTV - Dramma",Marshals: A Yellowstone Story S02 E08
 https://vixsrc.to/tv/290856/2/8?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/53zfAh8EAUaKYbKhCS7Nf3IvvQm.jpg" group-title="SerieTV - Dramma",Marshals: A Yellowstone Story S02 E09
+https://vixsrc.to/tv/290856/2/9?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/xHfafw9UmomDc7jO25s9MpiL4Zs.jpg" group-title="SerieTV - Dramma",DTF St. Louis S01 E01
 https://vixsrc.to/tv/206828/1/1?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/xHfafw9UmomDc7jO25s9MpiL4Zs.jpg" group-title="SerieTV - Dramma",DTF St. Louis S01 E02
@@ -281645,6 +281701,8 @@ https://vixsrc.to/tv/81723/4/3?lang=it/series/
 https://vixsrc.to/tv/81723/4/4?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/4zXlBCc1rNTDtrfMCBFIGKWlwnC.jpg" group-title="SerieTV - Dramma",The Gilded Age S04 E05
 https://vixsrc.to/tv/81723/4/5?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/4zXlBCc1rNTDtrfMCBFIGKWlwnC.jpg" group-title="SerieTV - Dramma",The Gilded Age S04 E06
+https://vixsrc.to/tv/81723/4/6?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/mU51EB4OSEL7oxMIub1Rl7N0xFB.jpg" group-title="SerieTV - Dramma",The Responder S01 E01
 https://vixsrc.to/tv/155346/1/1?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/mU51EB4OSEL7oxMIub1Rl7N0xFB.jpg" group-title="SerieTV - Dramma",The Responder S01 E02
@@ -303897,6 +303955,8 @@ https://vixsrc.to/tv/85077/6/3?lang=it/series/
 https://vixsrc.to/tv/85077/6/4?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2pnZWHg9E34LLwLBLYUPLdZwer8.jpg" group-title="SerieTV - Dramma",The Chosen S06 E05
 https://vixsrc.to/tv/85077/6/5?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2pnZWHg9E34LLwLBLYUPLdZwer8.jpg" group-title="SerieTV - Dramma",The Chosen S06 E06
+https://vixsrc.to/tv/85077/6/6?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/dHKjOEnAWiMzngxNzuC9NiXqMfB.jpg" group-title="SerieTV - Dramma",My First First Love S01 E01
 https://vixsrc.to/tv/87527/1/1?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/dHKjOEnAWiMzngxNzuC9NiXqMfB.jpg" group-title="SerieTV - Dramma",My First First Love S01 E02
@@ -399227,6 +399287,8 @@ https://vixsrc.to/tv/85077/6/3?lang=it/series/
 https://vixsrc.to/tv/85077/6/4?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2pnZWHg9E34LLwLBLYUPLdZwer8.jpg" group-title="SerieTV - Famiglia",The Chosen S06 E05
 https://vixsrc.to/tv/85077/6/5?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2pnZWHg9E34LLwLBLYUPLdZwer8.jpg" group-title="SerieTV - Famiglia",The Chosen S06 E06
+https://vixsrc.to/tv/85077/6/6?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/eBXPszS99LKPni5SKDykuWJJrYF.jpg" group-title="SerieTV - Famiglia",Ci mancava solo Nick S01 E01
 https://vixsrc.to/tv/82578/1/1?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/eBXPszS99LKPni5SKDykuWJJrYF.jpg" group-title="SerieTV - Famiglia",Ci mancava solo Nick S01 E02
@@ -481413,10 +481475,26 @@ https://vixsrc.to/tv/261102/4/1?lang=it/series/
 https://vixsrc.to/tv/261102/4/3?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2jUolSAuIDcA5ilnX8aaeDKHEjf.jpg" group-title="SerieTV - Reality",La vita segreta delle mogli Mormoni S04 E05
 https://vixsrc.to/tv/261102/4/5?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2jUolSAuIDcA5ilnX8aaeDKHEjf.jpg" group-title="SerieTV - Reality",La vita segreta delle mogli Mormoni S04 E06
+https://vixsrc.to/tv/261102/4/6?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2jUolSAuIDcA5ilnX8aaeDKHEjf.jpg" group-title="SerieTV - Reality",La vita segreta delle mogli Mormoni S04 E07
 https://vixsrc.to/tv/261102/4/7?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2jUolSAuIDcA5ilnX8aaeDKHEjf.jpg" group-title="SerieTV - Reality",La vita segreta delle mogli Mormoni S04 E08
+https://vixsrc.to/tv/261102/4/8?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2jUolSAuIDcA5ilnX8aaeDKHEjf.jpg" group-title="SerieTV - Reality",La vita segreta delle mogli Mormoni S04 E09
 https://vixsrc.to/tv/261102/4/9?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2jUolSAuIDcA5ilnX8aaeDKHEjf.jpg" group-title="SerieTV - Reality",La vita segreta delle mogli Mormoni S04 E10
+https://vixsrc.to/tv/261102/4/10?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2jUolSAuIDcA5ilnX8aaeDKHEjf.jpg" group-title="SerieTV - Reality",La vita segreta delle mogli Mormoni S05 E01
+https://vixsrc.to/tv/261102/5/1?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2jUolSAuIDcA5ilnX8aaeDKHEjf.jpg" group-title="SerieTV - Reality",La vita segreta delle mogli Mormoni S05 E02
+https://vixsrc.to/tv/261102/5/2?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2jUolSAuIDcA5ilnX8aaeDKHEjf.jpg" group-title="SerieTV - Reality",La vita segreta delle mogli Mormoni S05 E03
+https://vixsrc.to/tv/261102/5/3?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2jUolSAuIDcA5ilnX8aaeDKHEjf.jpg" group-title="SerieTV - Reality",La vita segreta delle mogli Mormoni S05 E04
+https://vixsrc.to/tv/261102/5/4?lang=it/series/
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/2jUolSAuIDcA5ilnX8aaeDKHEjf.jpg" group-title="SerieTV - Reality",La vita segreta delle mogli Mormoni S05 E05
+https://vixsrc.to/tv/261102/5/5?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/lxL9sEHOy57FBsLEKKGZ9Lg6GYG.jpg" group-title="SerieTV - Reality",A-List to Playlist S01 E01
 https://vixsrc.to/tv/248123/1/1?lang=it/series/
 #EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w500/lxL9sEHOy57FBsLEKKGZ9Lg6GYG.jpg" group-title="SerieTV - Reality",A-List to Playlist S01 E02
