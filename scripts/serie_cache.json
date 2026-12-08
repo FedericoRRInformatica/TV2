@@ -71192,5 +71192,41 @@
       99
     ],
     "cached_at": "2026-12-06T08:40:18.797166"
+  },
+  "324434": {
+    "id": 324434,
+    "name": "Soy Luna: Ritorno sulla pista",
+    "original_name": "Soy Luna: Volver a rodar",
+    "first_air_date": "2026-07-24",
+    "vote_average": 7.4,
+    "poster_path": "/3gzwiyE7jHHvjWS8WBEqztCqxD9.jpg",
+    "genre_ids": [
+      10751,
+      35,
+      18
+    ],
+    "cached_at": "2026-12-08T11:45:24.521207"
+  },
+  "344257": {
+    "id": 344257,
+    "name": "Svergognata",
+    "original_name": "Svergognata",
+    "first_air_date": "2026-11-30",
+    "vote_average": 0.0,
+    "poster_path": "/6MtMeKMpjDSWzGCVcNRrQVLotaY.jpg",
+    "genre_ids": [],
+    "cached_at": "2026-12-08T11:45:24.528881"
+  },
+  "65517": {
+    "id": 65517,
+    "name": "Cooked",
+    "original_name": "Cooked",
+    "first_air_date": "2016-02-19",
+    "vote_average": 7.3,
+    "poster_path": "/qvldYM2RUEvK3w2M0YXlrJWblkf.jpg",
+    "genre_ids": [
+      99
+    ],
+    "cached_at": "2026-12-08T11:45:24.531322"
   }
 }
