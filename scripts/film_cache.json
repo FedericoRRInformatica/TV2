@@ -182673,5 +182673,89 @@
       9648
     ],
     "cached_at": "2026-12-07T09:38:51.890868"
+  },
+  "1600653": {
+    "id": 1600653,
+    "title": "The 12 Dates of Christmas",
+    "release_date": "2026-12-31",
+    "vote_average": 0.0,
+    "poster_path": "/w82vKEoYNZ9SxYxvccxO85CnZKE.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "cached_at": "2026-12-08T11:46:36.074416"
+  },
+  "53805": {
+    "id": 53805,
+    "title": "Cemento armato",
+    "release_date": "2007-10-05",
+    "vote_average": 5.9,
+    "poster_path": "/pdxu2zIcyOqkZMVesOPcbHnpGti.jpg",
+    "genre_ids": [
+      53,
+      18
+    ],
+    "cached_at": "2026-12-08T11:46:36.083668"
+  },
+  "1370814": {
+    "id": 1370814,
+    "title": "The Plague",
+    "release_date": "2025-12-24",
+    "vote_average": 6.412,
+    "poster_path": "/b0RWuqzgvyfiIYU4QfgJHhmxZF4.jpg",
+    "genre_ids": [
+      18,
+      53,
+      27
+    ],
+    "cached_at": "2026-12-08T11:46:36.085161"
+  },
+  "468": {
+    "id": 468,
+    "title": "Belli e dannati",
+    "release_date": "1991-02-01",
+    "vote_average": 7.033,
+    "poster_path": "/is0pGR3nlo23jKbXanhYb5mzH7V.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-08T11:46:36.085873"
+  },
+  "858035": {
+    "id": 858035,
+    "title": "Klara e il sole",
+    "release_date": "2026-10-21",
+    "vote_average": 6.3,
+    "poster_path": "/9pbXmKk4EgTkQKBdiCgiEdhI6eG.jpg",
+    "genre_ids": [
+      878,
+      18
+    ],
+    "cached_at": "2026-12-08T11:46:36.096018"
+  },
+  "1601652": {
+    "id": 1601652,
+    "title": "The Baddest Speechwriter of All: storia dell'avvocato di Martin Luther King",
+    "release_date": "2026-01-23",
+    "vote_average": 0.0,
+    "poster_path": "/4rkG2U0OOauyiYLYsBdfuikLlWY.jpg",
+    "genre_ids": [
+      99
+    ],
+    "cached_at": "2026-12-08T11:46:36.100954"
+  },
+  "12112": {
+    "id": 12112,
+    "title": "M'ama non m'ama",
+    "release_date": "2002-03-27",
+    "vote_average": 6.725,
+    "poster_path": "/kRGxFrmzxSeSEHv2R5jyr6EZ4aV.jpg",
+    "genre_ids": [
+      18,
+      10749,
+      53
+    ],
+    "cached_at": "2026-12-08T11:46:36.106754"
   }
 }
