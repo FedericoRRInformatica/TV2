@@ -182757,5 +182757,82 @@
       53
     ],
     "cached_at": "2026-12-08T11:46:36.106754"
+  },
+  "19164": {
+    "id": 19164,
+    "title": "Alla ricerca della valle incantata 4 - La terra delle nebbie",
+    "release_date": "1996-11-01",
+    "vote_average": 6.2,
+    "poster_path": "/3reWJM2b5wwmJWYx6FGceTqWVn7.jpg",
+    "genre_ids": [
+      12,
+      16,
+      35,
+      10751
+    ],
+    "cached_at": "2026-12-09T12:30:46.614101"
+  },
+  "10699": {
+    "id": 10699,
+    "title": "Eroe per caso",
+    "release_date": "1992-10-02",
+    "vote_average": 6.299,
+    "poster_path": "/qshuiI4XN9NunGCLuFxvujRKHer.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "cached_at": "2026-12-09T12:30:46.618853"
+  },
+  "1728113": {
+    "id": 1728113,
+    "title": "KATSEYE: Wild Hearts",
+    "release_date": "2026-08-12",
+    "vote_average": 6.9,
+    "poster_path": "/vuqQhyka0VOFWGpTsO9d6H1VRFl.jpg",
+    "genre_ids": [
+      99,
+      10402
+    ],
+    "cached_at": "2026-12-09T12:30:46.618866"
+  },
+  "19165": {
+    "id": 19165,
+    "title": "Alla ricerca della valle incantata 5 - L'isola misteriosa",
+    "release_date": "1997-09-12",
+    "vote_average": 6.3,
+    "poster_path": "/9jrLpNETtuW1HqLyyxS8AlJI61f.jpg",
+    "genre_ids": [
+      16,
+      10751,
+      12
+    ],
+    "cached_at": "2026-12-09T12:30:46.623125"
+  },
+  "17796": {
+    "id": 17796,
+    "title": "Freaked - Sgorbi",
+    "release_date": "1993-10-01",
+    "vote_average": 6.24,
+    "poster_path": "/2UXKoAWPhn8kwTCeLQJQBHZXcvO.jpg",
+    "genre_ids": [
+      35,
+      878,
+      27
+    ],
+    "cached_at": "2026-12-09T12:30:46.637251"
+  },
+  "950028": {
+    "id": 950028,
+    "title": "The Invite - Il piacere è tutto nostro",
+    "release_date": "2026-06-25",
+    "vote_average": 7.194,
+    "poster_path": "/p9kaEC6mE6oNFhZjkbA1ALuvv2q.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749
+    ],
+    "cached_at": "2026-12-09T12:30:47.026221"
   }
 }
