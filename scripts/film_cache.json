@@ -182834,5 +182834,106 @@
       10749
     ],
     "cached_at": "2026-12-09T12:30:47.026221"
+  },
+  "55061": {
+    "id": 55061,
+    "title": "Frankie & Alice",
+    "release_date": "2010-12-10",
+    "vote_average": 5.961,
+    "poster_path": "/4zXkZirn2QezrEFHWeAOkOxdjxj.jpg",
+    "genre_ids": [
+      18,
+      53
+    ],
+    "cached_at": "2026-12-10T15:12:16.042498"
+  },
+  "924482": {
+    "id": 924482,
+    "title": "The Ledge",
+    "release_date": "2022-02-18",
+    "vote_average": 6.6,
+    "poster_path": "/93XUO9rlMw21PeAyDKzzTLTzmjO.jpg",
+    "genre_ids": [
+      53,
+      12
+    ],
+    "cached_at": "2026-12-10T15:12:16.047454"
+  },
+  "385320": {
+    "id": 385320,
+    "title": "Zoombies",
+    "release_date": "2016-04-29",
+    "vote_average": 5.0,
+    "poster_path": "/vXvzJUF1VzgUVkyWLEANbocsrEy.jpg",
+    "genre_ids": [
+      878,
+      28,
+      27
+    ],
+    "cached_at": "2026-12-10T15:12:16.051659"
+  },
+  "62495": {
+    "id": 62495,
+    "title": "Primo amore",
+    "release_date": "2004-02-13",
+    "vote_average": 6.6,
+    "poster_path": "/4cqYPqyWi5X0h6Ss1Y0RPkMqgmK.jpg",
+    "genre_ids": [
+      18,
+      10749,
+      27
+    ],
+    "cached_at": "2026-12-10T15:12:16.079186"
+  },
+  "1437511": {
+    "id": 1437511,
+    "title": "Come rapinare una banca",
+    "release_date": "2026-11-10",
+    "vote_average": 6.387,
+    "poster_path": "/c0wJ0zBp0pgacpdn3foT9MlFZpW.jpg",
+    "genre_ids": [
+      28,
+      80,
+      53
+    ],
+    "cached_at": "2026-12-10T15:12:16.082311"
+  },
+  "29919": {
+    "id": 29919,
+    "title": "6 Mogli e Un Papà",
+    "release_date": "2009-06-18",
+    "vote_average": 5.2,
+    "poster_path": "/kE38ojtobJiYdPtb07nJYil3UKF.jpg",
+    "genre_ids": [
+      35
+    ],
+    "cached_at": "2026-12-10T15:12:16.082320"
+  },
+  "8285": {
+    "id": 8285,
+    "title": "The Spirit",
+    "release_date": "2008-12-25",
+    "vote_average": 4.775,
+    "poster_path": "/3yjlatJjlkQu4UDQVh2Mak3cly9.jpg",
+    "genre_ids": [
+      28,
+      14,
+      80,
+      53
+    ],
+    "cached_at": "2026-12-10T15:12:16.084139"
+  },
+  "1625106": {
+    "id": 1625106,
+    "title": "Permafrost",
+    "release_date": "2026-12-10",
+    "vote_average": 0.0,
+    "poster_path": "/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
+    "genre_ids": [
+      28,
+      35,
+      18
+    ],
+    "cached_at": "2026-12-10T15:12:16.111070"
   }
 }
