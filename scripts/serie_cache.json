@@ -71228,5 +71228,56 @@
       99
     ],
     "cached_at": "2026-12-08T11:45:24.531322"
+  },
+  "270596": {
+    "id": 270596,
+    "name": "L'omicidio di JonBenét Ramsey",
+    "original_name": "The Murder of JonBenét Ramsey",
+    "first_air_date": "2026-12-10",
+    "vote_average": 10.0,
+    "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+    "genre_ids": [
+      18,
+      80
+    ],
+    "cached_at": "2026-12-10T15:11:10.062119"
+  },
+  "336108": {
+    "id": 336108,
+    "name": "Rauls – Truffatori senza limiti",
+    "original_name": "Rauls",
+    "first_air_date": "2026-12-09",
+    "vote_average": 2.0,
+    "poster_path": "/jmVHnZZanA76GxSci0vssnktu9Y.jpg",
+    "genre_ids": [
+      18,
+      80
+    ],
+    "cached_at": "2026-12-10T15:11:10.063119"
+  },
+  "331480": {
+    "id": 331480,
+    "name": "Who the Hell Is Hamish?",
+    "original_name": "Who the Hell Is Hamish?",
+    "first_air_date": "2026-12-10",
+    "vote_average": 0.0,
+    "poster_path": "/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
+    "genre_ids": [
+      18,
+      80
+    ],
+    "cached_at": "2026-12-10T15:11:10.064294"
+  },
+  "338215": {
+    "id": 338215,
+    "name": "La rivolta",
+    "original_name": "Bunt",
+    "first_air_date": "2026-12-09",
+    "vote_average": 6.0,
+    "poster_path": "/dz8ilt25h9BOZ3tHw6JMNzd7Srt.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-10T15:11:10.068043"
   }
 }
