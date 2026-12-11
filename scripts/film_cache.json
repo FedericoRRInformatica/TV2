@@ -182935,5 +182935,111 @@
       18
     ],
     "cached_at": "2026-12-10T15:12:16.111070"
+  },
+  "1503762": {
+    "id": 1503762,
+    "title": "Ragione e sentimento",
+    "release_date": "2026-09-23",
+    "vote_average": 7.194,
+    "poster_path": "/bwZCHb0qCFP2QT3QylGixpsNo8D.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "cached_at": "2026-12-11T16:14:11.543553"
+  },
+  "1623160": {
+    "id": 1623160,
+    "title": "In nome di altri",
+    "release_date": "2026-12-11",
+    "vote_average": 0.0,
+    "poster_path": "/wCPh8HMAxXkcfvE5os2CR92qM2k.jpg",
+    "genre_ids": [
+      53
+    ],
+    "cached_at": "2026-12-11T16:14:11.547204"
+  },
+  "1548708": {
+    "id": 1548708,
+    "title": "SAKAMOTO DAYS",
+    "release_date": "2026-04-29",
+    "vote_average": 6.656,
+    "poster_path": "/6IHypVNR2WBcfxU1E4WAZvCpN18.jpg",
+    "genre_ids": [
+      28,
+      35,
+      80
+    ],
+    "cached_at": "2026-12-11T16:14:11.560395"
+  },
+  "10363": {
+    "id": 10363,
+    "title": "Delitto in pieno sole",
+    "release_date": "1960-03-10",
+    "vote_average": 7.6,
+    "poster_path": "/w3J9MXKHaqyMEkojGm1b4AK9KR4.jpg",
+    "genre_ids": [
+      80,
+      18,
+      53
+    ],
+    "cached_at": "2026-12-11T16:14:11.562020"
+  },
+  "1512007": {
+    "id": 1512007,
+    "title": "Non è la fine del mondo",
+    "release_date": "2026-03-26",
+    "vote_average": 6.0,
+    "poster_path": "/zs2qYx9GleFOJbuxVBe1F65w9WG.jpg",
+    "genre_ids": [
+      10749,
+      35
+    ],
+    "cached_at": "2026-12-11T16:14:11.563252"
+  },
+  "1515392": {
+    "id": 1515392,
+    "title": "Bad Day",
+    "release_date": "2026-12-11",
+    "vote_average": 8.0,
+    "poster_path": "/al623Fg6A586GAOkOJPxRerMFW9.jpg",
+    "genre_ids": [
+      35
+    ],
+    "cached_at": "2026-12-11T16:14:11.563264"
+  },
+  "264800": {
+    "id": 264800,
+    "title": "L'oro di Scampia",
+    "release_date": "2014-02-10",
+    "vote_average": 7.4,
+    "poster_path": "/bgBnoXzQ2DaojlQWTbUSOXP3H0c.jpg",
+    "genre_ids": [
+      18,
+      10770
+    ],
+    "cached_at": "2026-12-11T16:14:11.565152"
+  },
+  "1731347": {
+    "id": 1731347,
+    "title": "Marco Bellocchio - La porta della realtà",
+    "release_date": "2026-08-27",
+    "vote_average": 0.0,
+    "poster_path": "/lKtcKzZHoZyFVFrF2VNdfJo5imw.jpg",
+    "genre_ids": [
+      99
+    ],
+    "cached_at": "2026-12-11T16:14:11.572539"
+  },
+  "66970": {
+    "id": 66970,
+    "title": "La passione di Bernadette",
+    "release_date": "1988-02-17",
+    "vote_average": 6.3,
+    "poster_path": "/A8ncSIajEr2iCZFWAqxfklqNugG.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-11T16:14:11.577206"
   }
 }
