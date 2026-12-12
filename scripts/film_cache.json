@@ -183041,5 +183041,78 @@
       18
     ],
     "cached_at": "2026-12-11T16:14:11.577206"
+  },
+  "156145": {
+    "id": 156145,
+    "title": "Due cuori, una cappella",
+    "release_date": "1975-10-02",
+    "vote_average": 5.2,
+    "poster_path": "/vcQWHh0nCOYymlugeubadrWrVS.jpg",
+    "genre_ids": [
+      35
+    ],
+    "cached_at": "2026-12-12T15:30:12.684288"
+  },
+  "5203": {
+    "id": 5203,
+    "title": "Orchidea selvaggia",
+    "release_date": "1989-12-22",
+    "vote_average": 5.25,
+    "poster_path": "/9GbIepdOn3d1Pg3sJ5IbGfyGdz1.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "cached_at": "2026-12-12T15:30:12.688849"
+  },
+  "31681": {
+    "id": 31681,
+    "title": "Duello nel Pacifico",
+    "release_date": "1968-12-19",
+    "vote_average": 6.983,
+    "poster_path": "/1fJCey30yoCfonLsfAHNqttnYC4.jpg",
+    "genre_ids": [
+      18,
+      10752,
+      12
+    ],
+    "cached_at": "2026-12-12T15:30:12.689551"
+  },
+  "1185344": {
+    "id": 1185344,
+    "title": "The Beast - Caccia al presidente",
+    "release_date": "2026-10-08",
+    "vote_average": 5.0,
+    "poster_path": "/ocg5JfJP19fodcv5uQUApkmZMdI.jpg",
+    "genre_ids": [
+      28,
+      53
+    ],
+    "cached_at": "2026-12-12T15:30:12.693838"
+  },
+  "5233": {
+    "id": 5233,
+    "title": "Orchidea selvaggia 2",
+    "release_date": "1991-10-31",
+    "vote_average": 5.24,
+    "poster_path": "/6EFO2q0h1uPbFiI9RwL0WuKigWG.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "cached_at": "2026-12-12T15:30:12.695305"
+  },
+  "1215020": {
+    "id": 1215020,
+    "title": "American Sweatshop - Guarda Fino Alla Fine",
+    "release_date": "2025-09-19",
+    "vote_average": 5.526,
+    "poster_path": "/38OuhBN7yga2nJSP16VPSOJ2Mwz.jpg",
+    "genre_ids": [
+      53,
+      9648,
+      18
+    ],
+    "cached_at": "2026-12-12T15:30:12.695314"
   }
 }
