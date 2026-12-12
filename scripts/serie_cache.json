@@ -71302,5 +71302,19 @@
       35
     ],
     "cached_at": "2026-12-11T16:13:06.238872"
+  },
+  "9687": {
+    "id": 9687,
+    "name": "L'Odissea",
+    "original_name": "The Odyssey",
+    "first_air_date": "1997-05-18",
+    "vote_average": 7.295,
+    "poster_path": "/zVO6Y8IRPsoF0uZjY42KGOz0ZGy.jpg",
+    "genre_ids": [
+      10759,
+      10765,
+      18
+    ],
+    "cached_at": "2026-12-12T15:29:12.077655"
   }
 }
