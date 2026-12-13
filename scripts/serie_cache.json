@@ -71316,5 +71316,44 @@
       18
     ],
     "cached_at": "2026-12-12T15:29:12.077655"
+  },
+  "343253": {
+    "id": 343253,
+    "name": "TIMBERLAKE",
+    "original_name": "TIMBERLAKE",
+    "first_air_date": "2026-12-10",
+    "vote_average": 7.0,
+    "poster_path": "/87llfIAwCIlIqiDpMb4x932qTqE.jpg",
+    "genre_ids": [
+      99
+    ],
+    "cached_at": "2026-12-13T14:16:54.645968"
+  },
+  "63314": {
+    "id": 63314,
+    "name": "Club de Cuervos",
+    "original_name": "Club de Cuervos",
+    "first_air_date": "2015-08-07",
+    "vote_average": 8.398,
+    "poster_path": "/fctsQt5NjZg5VxFVr9amJpHCjzo.jpg",
+    "genre_ids": [
+      18,
+      35
+    ],
+    "cached_at": "2026-12-13T14:16:54.645986"
+  },
+  "255834": {
+    "id": 255834,
+    "name": "Garfield",
+    "original_name": "Garfield",
+    "first_air_date": "2026-12-11",
+    "vote_average": 10.0,
+    "poster_path": "/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
+    "genre_ids": [
+      16,
+      35,
+      10751
+    ],
+    "cached_at": "2026-12-13T14:16:54.653061"
   }
 }
