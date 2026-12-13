@@ -183114,5 +183114,129 @@
       18
     ],
     "cached_at": "2026-12-12T15:30:12.695314"
+  },
+  "15723": {
+    "id": 15723,
+    "title": "The Big Kahuna",
+    "release_date": "1999-11-17",
+    "vote_average": 6.761,
+    "poster_path": "/uXFMRSO2iuQL2lL2BW1iVRBQStz.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "cached_at": "2026-12-13T14:18:11.309684"
+  },
+  "293": {
+    "id": 293,
+    "title": "In mezzo scorre il fiume",
+    "release_date": "1992-10-09",
+    "vote_average": 6.996,
+    "poster_path": "/kYDNLtUvUkAiUtK4PsAeqZct25W.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-13T14:18:11.313806"
+  },
+  "82367": {
+    "id": 82367,
+    "title": "Il marito",
+    "release_date": "1958-02-06",
+    "vote_average": 6.353,
+    "poster_path": "/xzF5A497bzNHmvTbgTXAbItmClP.jpg",
+    "genre_ids": [
+      35
+    ],
+    "cached_at": "2026-12-13T14:18:11.315771"
+  },
+  "7985": {
+    "id": 7985,
+    "title": "Penelope",
+    "release_date": "2006-10-07",
+    "vote_average": 6.7,
+    "poster_path": "/vfWRgvGimCNK8l5aatMPmSkDy3k.jpg",
+    "genre_ids": [
+      14,
+      35,
+      10749
+    ],
+    "cached_at": "2026-12-13T14:18:11.330381"
+  },
+  "3040": {
+    "id": 3040,
+    "title": "I guardiani della notte",
+    "release_date": "2004-07-08",
+    "vote_average": 6.204,
+    "poster_path": "/zvaG3LQyjykn7Ir4DrzfAjC8tFN.jpg",
+    "genre_ids": [
+      14,
+      28,
+      53
+    ],
+    "cached_at": "2026-12-13T14:18:11.331649"
+  },
+  "19183": {
+    "id": 19183,
+    "title": "The Derby Stallion",
+    "release_date": "2005-07-04",
+    "vote_average": 5.9,
+    "poster_path": "/r9HYV3P2bWp9twNKmLDumyPgRn5.jpg",
+    "genre_ids": [
+      18,
+      10751
+    ],
+    "cached_at": "2026-12-13T14:18:11.332953"
+  },
+  "9905": {
+    "id": 9905,
+    "title": "Piccoli omicidi tra amici",
+    "release_date": "1994-12-22",
+    "vote_average": 6.977,
+    "poster_path": "/nwBhL8hKbSCViDBgWe3jasxrExt.jpg",
+    "genre_ids": [
+      80,
+      53
+    ],
+    "cached_at": "2026-12-13T14:18:11.337063"
+  },
+  "11953": {
+    "id": 11953,
+    "title": "Kagemusha - L'ombra del guerriero",
+    "release_date": "1980-04-26",
+    "vote_average": 7.813,
+    "poster_path": "/jAqvbXwN3BWHpXrdGOoeMfjn58e.jpg",
+    "genre_ids": [
+      28,
+      18,
+      36,
+      10752
+    ],
+    "cached_at": "2026-12-13T14:18:11.395896"
+  },
+  "16938": {
+    "id": 16938,
+    "title": "Black Christmas - Un Natale rosso sangue",
+    "release_date": "1974-10-11",
+    "vote_average": 6.964,
+    "poster_path": "/pbHcRXZ6bP5LdXoAb5luCaS8rfo.jpg",
+    "genre_ids": [
+      27,
+      9648,
+      80
+    ],
+    "cached_at": "2026-12-13T14:18:11.435231"
+  },
+  "406994": {
+    "id": 406994,
+    "title": "Better Watch Out",
+    "release_date": "2017-10-06",
+    "vote_average": 6.638,
+    "poster_path": "/2GqoXymnA6Vh6B0NonLGcdXTFpu.jpg",
+    "genre_ids": [
+      27,
+      53,
+      35
+    ],
+    "cached_at": "2026-12-13T14:18:12.141166"
   }
 }
