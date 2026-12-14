@@ -71355,5 +71355,67 @@
       10751
     ],
     "cached_at": "2026-12-13T14:16:54.653061"
+  },
+  "256726": {
+    "id": 256726,
+    "name": "Tantara",
+    "original_name": "천천히 강렬하게",
+    "first_air_date": "2026-12-11",
+    "vote_average": 6.333,
+    "poster_path": "/foT1eLEACnanxo9qM7DK0GlCSnP.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-14T15:25:47.823048"
+  },
+  "343245": {
+    "id": 343245,
+    "name": "Andrew Tate: Toxic Empire",
+    "original_name": "Andrew Tate: Toxic Empire",
+    "first_air_date": "2026-11-25",
+    "vote_average": 4.8,
+    "poster_path": "/2WiOzg59SvGveBuZFTnfXdALcdv.jpg",
+    "genre_ids": [
+      99,
+      80
+    ],
+    "cached_at": "2026-12-14T15:25:47.823753"
+  },
+  "324581": {
+    "id": 324581,
+    "name": "ラストノート",
+    "original_name": "ラストノート",
+    "first_air_date": "2026-07-09",
+    "vote_average": 0.0,
+    "poster_path": "/9OxLmNOeS9eaB2d9MQxaMNRflos.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-14T15:25:47.824858"
+  },
+  "86733": {
+    "id": 86733,
+    "name": "Traitors",
+    "original_name": "Traitors",
+    "first_air_date": "2019-02-17",
+    "vote_average": 6.222,
+    "poster_path": "/3OI66SF1M0bsnP6kWh8uqJORpcT.jpg",
+    "genre_ids": [
+      10768,
+      18
+    ],
+    "cached_at": "2026-12-14T15:25:47.830752"
+  },
+  "301391": {
+    "id": 301391,
+    "name": "Bienvenidos a El Bulli",
+    "original_name": "Gènesi",
+    "first_air_date": "2026-09-21",
+    "vote_average": 6.571,
+    "poster_path": "/snrRW8Dc4iMMWqSXejxr0LvMhJs.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-14T15:25:47.832613"
   }
 }
