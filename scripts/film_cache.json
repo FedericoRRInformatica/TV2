@@ -183238,5 +183238,95 @@
       35
     ],
     "cached_at": "2026-12-13T14:18:12.141166"
+  },
+  "1128505": {
+    "id": 1128505,
+    "title": "La mia amica Zoe",
+    "release_date": "2024-03-09",
+    "vote_average": 6.325,
+    "poster_path": "/bDnmDsqSyCdnhlIj1MyZqltjylY.jpg",
+    "genre_ids": [
+      35,
+      10752,
+      18
+    ],
+    "cached_at": "2026-12-14T15:27:06.696773"
+  },
+  "7548": {
+    "id": 7548,
+    "title": "The Libertine",
+    "release_date": "2004-09-16",
+    "vote_average": 5.937,
+    "poster_path": "/i3NOs3gnTyYdoqRjUN46Eob5mYG.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "cached_at": "2026-12-14T15:27:06.700906"
+  },
+  "16617": {
+    "id": 16617,
+    "title": "Nella mente del serial killer",
+    "release_date": "2004-05-07",
+    "vote_average": 6.433,
+    "poster_path": "/rGf0BtVxaLJaEi86NrI2hwpgnL4.jpg",
+    "genre_ids": [
+      9648,
+      53,
+      80
+    ],
+    "cached_at": "2026-12-14T15:27:06.708506"
+  },
+  "8512": {
+    "id": 8512,
+    "title": "Il diavolo in blu",
+    "release_date": "1995-09-29",
+    "vote_average": 6.464,
+    "poster_path": "/v0p7ppECkI1Z3PmvQ0GnFmDuyFL.jpg",
+    "genre_ids": [
+      53,
+      80,
+      18,
+      9648
+    ],
+    "cached_at": "2026-12-14T15:27:06.713681"
+  },
+  "1514026": {
+    "id": 1514026,
+    "title": "Buddy",
+    "release_date": "2026-08-27",
+    "vote_average": 6.679,
+    "poster_path": "/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
+    "genre_ids": [
+      27,
+      35,
+      14
+    ],
+    "cached_at": "2026-12-14T15:27:06.729194"
+  },
+  "159128": {
+    "id": 159128,
+    "title": "We Are What We Are",
+    "release_date": "2013-09-27",
+    "vote_average": 5.744,
+    "poster_path": "/6plnNLDgKFhbnV8IyQLwnxnNaU0.jpg",
+    "genre_ids": [
+      18,
+      27,
+      53
+    ],
+    "cached_at": "2026-12-14T15:27:06.730049"
+  },
+  "1400336": {
+    "id": 1400336,
+    "title": "Ti presento i Fotter",
+    "release_date": "2026-11-21",
+    "vote_average": 7.006,
+    "poster_path": "/ekWQkK9aI41TUBX4nrmKUyfW5ly.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "cached_at": "2026-12-14T15:27:06.764051"
   }
 }
