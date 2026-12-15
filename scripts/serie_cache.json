@@ -71417,5 +71417,30 @@
       18
     ],
     "cached_at": "2026-12-14T15:25:47.832613"
+  },
+  "331822": {
+    "id": 331822,
+    "name": "Sunshine Girls",
+    "original_name": "Sunshine Girls",
+    "first_air_date": "2026-12-15",
+    "vote_average": 0.0,
+    "poster_path": "/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-15T20:07:26.703545"
+  },
+  "345445": {
+    "id": 345445,
+    "name": "Lupus: chi mente?",
+    "original_name": "Lupus: chi mente?",
+    "first_air_date": "2026-12-10",
+    "vote_average": 0.0,
+    "poster_path": "/7twm25tXTRqArAox02rEX16fnJN.jpg",
+    "genre_ids": [
+      9648,
+      10764
+    ],
+    "cached_at": "2026-12-15T20:07:26.704858"
   }
 }
