@@ -183388,5 +183388,128 @@
       18
     ],
     "cached_at": "2026-12-15T20:08:28.040122"
+  },
+  "56783": {
+    "id": 56783,
+    "title": "Tutti giù per terra",
+    "release_date": "1997-04-24",
+    "vote_average": 6.614,
+    "poster_path": "/yQ6Z8HlZDSkc0T8Q9exMFCiEOj0.jpg",
+    "genre_ids": [
+      35
+    ],
+    "cached_at": "2026-12-16T12:12:24.078116"
+  },
+  "1559982": {
+    "id": 1559982,
+    "title": "Give Me Some Sugah",
+    "release_date": "2026-12-16",
+    "vote_average": 0.0,
+    "poster_path": "/jCo0WJZtVqAlNfgB4mthc5yGyuy.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-16T12:12:24.082660"
+  },
+  "43989": {
+    "id": 43989,
+    "title": "Sud",
+    "release_date": "1993-10-17",
+    "vote_average": 6.8,
+    "poster_path": "/5lOk8ryFSwfpLCNtzJiRFXWSECQ.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "cached_at": "2026-12-16T12:12:24.096011"
+  },
+  "14943": {
+    "id": 14943,
+    "title": "Crows Zero",
+    "release_date": "2007-10-26",
+    "vote_average": 7.097,
+    "poster_path": "/h9svAWnZDWGCAzS6yxjSPZ9SNWm.jpg",
+    "genre_ids": [
+      28,
+      35,
+      80
+    ],
+    "cached_at": "2026-12-16T12:12:24.099778"
+  },
+  "2639": {
+    "id": 2639,
+    "title": "Harry a pezzi",
+    "release_date": "1997-12-12",
+    "vote_average": 7.243,
+    "poster_path": "/tMiJT1MsM1nfkoMHrxaBBxF8Ak6.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "cached_at": "2026-12-16T12:12:24.102281"
+  },
+  "25716": {
+    "id": 25716,
+    "title": "Crows Zero II",
+    "release_date": "2009-04-11",
+    "vote_average": 7.224,
+    "poster_path": "/moULWzZJgqxck4cffb8I5NJxLmq.jpg",
+    "genre_ids": [
+      28,
+      12,
+      80,
+      35,
+      18,
+      53
+    ],
+    "cached_at": "2026-12-16T12:12:24.103857"
+  },
+  "1418657": {
+    "id": 1418657,
+    "title": "The Yeti",
+    "release_date": "2026-04-04",
+    "vote_average": 5.8,
+    "poster_path": "/zaqEfoKcWkVni2eONhJ7DRhMO8Q.jpg",
+    "genre_ids": [
+      27,
+      53
+    ],
+    "cached_at": "2026-12-16T12:12:24.104943"
+  },
+  "28049": {
+    "id": 28049,
+    "title": "Operazione paura",
+    "release_date": "1966-07-08",
+    "vote_average": 6.888,
+    "poster_path": "/3djhLfQPnQf5cQ30FPWscvEMsJw.jpg",
+    "genre_ids": [
+      27
+    ],
+    "cached_at": "2026-12-16T12:12:24.108861"
+  },
+  "1381": {
+    "id": 1381,
+    "title": "L'albero della vita - The Fountain",
+    "release_date": "2006-11-22",
+    "vote_average": 6.9,
+    "poster_path": "/kKUMMh3NpNNE8KMaOKWUIGlD8w4.jpg",
+    "genre_ids": [
+      18,
+      878,
+      10749
+    ],
+    "cached_at": "2026-12-16T12:12:24.119223"
+  },
+  "13787": {
+    "id": 13787,
+    "title": "Holy Smoke - Fuoco sacro",
+    "release_date": "1999-09-04",
+    "vote_average": 5.651,
+    "poster_path": "/l6sAFdSLa177cQRdArH3FETbQlw.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "cached_at": "2026-12-16T12:12:24.120415"
   }
 }
