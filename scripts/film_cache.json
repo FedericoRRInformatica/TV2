@@ -183511,5 +183511,76 @@
       18
     ],
     "cached_at": "2026-12-16T12:12:24.120415"
+  },
+  "26932": {
+    "id": 26932,
+    "title": "L'isola del Dr. Moreau",
+    "release_date": "1977-07-13",
+    "vote_average": 5.693,
+    "poster_path": "/qkziaQ04BdjXSa47K0fIvgjjFSi.jpg",
+    "genre_ids": [
+      878,
+      27,
+      12
+    ],
+    "cached_at": "2026-12-17T07:00:49.400781"
+  },
+  "2993": {
+    "id": 2993,
+    "title": "Una sull'altra",
+    "release_date": "1969-08-15",
+    "vote_average": 6.461,
+    "poster_path": "/m3AgUFdosbid0VcymGHt2ziiMfk.jpg",
+    "genre_ids": [
+      9648,
+      53
+    ],
+    "cached_at": "2026-12-17T07:00:49.413666"
+  },
+  "489064": {
+    "id": 489064,
+    "title": "3 from Hell",
+    "release_date": "2019-09-16",
+    "vote_average": 5.753,
+    "poster_path": "/iaURDnsqwTpFdg7RuizUp0nI2I4.jpg",
+    "genre_ids": [
+      27,
+      53
+    ],
+    "cached_at": "2026-12-17T07:00:49.415249"
+  },
+  "1831555": {
+    "id": 1831555,
+    "title": "A Deadly Affair: The Pamela Smart Story",
+    "release_date": "2026-12-16",
+    "vote_average": 6.0,
+    "poster_path": "/4m2ZAKU3FBRHVjsjnDhZPF9FSZv.jpg",
+    "genre_ids": [
+      99
+    ],
+    "cached_at": "2026-12-17T07:00:49.421668"
+  },
+  "10086": {
+    "id": 10086,
+    "title": "Il Cameraman e l'assassino",
+    "release_date": "1992-08-20",
+    "vote_average": 7.2,
+    "poster_path": "/qgWU91CewafFhMDJfbjtTqvuq2W.jpg",
+    "genre_ids": [
+      35,
+      80
+    ],
+    "cached_at": "2026-12-17T07:00:49.432456"
+  },
+  "43920": {
+    "id": 43920,
+    "title": "Dog Pound",
+    "release_date": "2010-04-24",
+    "vote_average": 7.239,
+    "poster_path": "/btkq5xE0GrHzdl8I49OGTUmCPYL.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-17T07:00:49.441846"
   }
 }
