@@ -183582,5 +183582,70 @@
       18
     ],
     "cached_at": "2026-12-17T07:00:49.441846"
+  },
+  "1458099": {
+    "id": 1458099,
+    "title": "The Only Living Pickpocket in New York",
+    "release_date": "2026-10-16",
+    "vote_average": 7.305,
+    "poster_path": "/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
+    "genre_ids": [
+      18,
+      53,
+      80
+    ],
+    "cached_at": "2026-12-18T06:24:21.723766"
+  },
+  "24402": {
+    "id": 24402,
+    "title": "Emmanuelle",
+    "release_date": "1974-06-25",
+    "vote_average": 6.0,
+    "poster_path": "/jkvbRIzUKFGj6DBrJsM9251Hq6Q.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "cached_at": "2026-12-18T06:24:21.736421"
+  },
+  "11951": {
+    "id": 11951,
+    "title": "Punto zero",
+    "release_date": "1971-01-15",
+    "vote_average": 7.088,
+    "poster_path": "/4vCoHTmvFlBDu0WZ1gfM3CAIsjy.jpg",
+    "genre_ids": [
+      28,
+      80,
+      18,
+      53
+    ],
+    "cached_at": "2026-12-18T06:24:21.740213"
+  },
+  "49852": {
+    "id": 49852,
+    "title": "Lo Schiaccianoci",
+    "release_date": "2010-11-24",
+    "vote_average": 4.949,
+    "poster_path": "/hPb1SQezdZsbiwEkRl5mZYDJ5BH.jpg",
+    "genre_ids": [
+      12,
+      14,
+      10751
+    ],
+    "cached_at": "2026-12-18T06:24:21.744261"
+  },
+  "1337886": {
+    "id": 1337886,
+    "title": "Silent Bite",
+    "release_date": "2024-09-28",
+    "vote_average": 4.438,
+    "poster_path": "/8TznNxjQB7jkN79W4xzNtaD34EC.jpg",
+    "genre_ids": [
+      27,
+      28,
+      14
+    ],
+    "cached_at": "2026-12-18T06:24:21.750271"
   }
 }
