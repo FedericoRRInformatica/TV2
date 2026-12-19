@@ -183647,5 +183647,99 @@
       14
     ],
     "cached_at": "2026-12-18T06:24:21.750271"
+  },
+  "1561834": {
+    "id": 1561834,
+    "title": "Profumo di bergamotto",
+    "release_date": "2026-11-18",
+    "vote_average": 7.568,
+    "poster_path": "/kq5ihVEqv7NT1eJVfupYqLNWDxG.jpg",
+    "genre_ids": [
+      10749,
+      18
+    ],
+    "cached_at": "2026-12-19T06:02:00.827394"
+  },
+  "332872": {
+    "id": 332872,
+    "title": "Julieta",
+    "release_date": "2016-04-08",
+    "vote_average": 6.978,
+    "poster_path": "/kiiAXDU4X0aZkaSg1iEKpRFycKR.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "cached_at": "2026-12-19T06:02:00.829301"
+  },
+  "671577": {
+    "id": 671577,
+    "title": "The Human Voice",
+    "release_date": "2020-09-03",
+    "vote_average": 6.723,
+    "poster_path": "/1ExeKYF7ryDKImnPg2LkDfcYizg.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-19T06:02:00.832146"
+  },
+  "1822888": {
+    "id": 1822888,
+    "title": "The Chosen: The Three Kings",
+    "release_date": "2026-12-14",
+    "vote_average": 6.0,
+    "poster_path": "/b8IsqOqVdN5PpaiyCL3cQuxNgaf.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-19T06:02:00.836043"
+  },
+  "229590": {
+    "id": 229590,
+    "title": "La Tosca",
+    "release_date": "1973-03-23",
+    "vote_average": 7.13,
+    "poster_path": "/jyJX4h4F1qBGmNj6UfBoBZPalSb.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-19T06:02:00.839726"
+  },
+  "1092934": {
+    "id": 1092934,
+    "title": "Il ministero dell’amore",
+    "release_date": "2026-12-18",
+    "vote_average": 0.0,
+    "poster_path": "/nALOboy8lInAzqG6vY9VIa8eCQl.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "cached_at": "2026-12-19T06:02:00.844590"
+  },
+  "127651": {
+    "id": 127651,
+    "title": "The Seasoning House",
+    "release_date": "2012-08-21",
+    "vote_average": 6.307,
+    "poster_path": "/6AJQlfKsaNuWM1uCpXwLzYk6vx4.jpg",
+    "genre_ids": [
+      27
+    ],
+    "cached_at": "2026-12-19T06:02:00.848755"
+  },
+  "940009": {
+    "id": 940009,
+    "title": "Ray Gunn",
+    "release_date": "2026-12-02",
+    "vote_average": 7.7,
+    "poster_path": "/lgnUZXIbGUfqC3CYglLNWpOM3nh.jpg",
+    "genre_ids": [
+      16,
+      878,
+      80,
+      9648
+    ],
+    "cached_at": "2026-12-19T06:02:00.863377"
   }
 }
