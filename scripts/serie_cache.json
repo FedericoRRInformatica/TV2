@@ -71483,5 +71483,19 @@
       99
     ],
     "cached_at": "2026-12-18T06:23:08.051950"
+  },
+  "296244": {
+    "id": 296244,
+    "name": "Frisco King",
+    "original_name": "Frisco King",
+    "first_air_date": "2026-12-18",
+    "vote_average": 9.25,
+    "poster_path": "/os92rN7yuta5okrQGldDIfWDJHk.jpg",
+    "genre_ids": [
+      80,
+      18,
+      35
+    ],
+    "cached_at": "2026-12-19T06:00:43.678119"
   }
 }
