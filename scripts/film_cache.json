@@ -183916,5 +183916,136 @@
       10751
     ],
     "cached_at": "2026-12-20T06:00:35.498622"
+  },
+  "127517": {
+    "id": 127517,
+    "title": "Disconnect",
+    "release_date": "2013-04-12",
+    "vote_average": 7.096,
+    "poster_path": "/m5QJRgsQxnLC1rmYZQiRgre8Z0G.jpg",
+    "genre_ids": [
+      18,
+      53
+    ],
+    "cached_at": "2026-12-21T07:02:37.282862"
+  },
+  "116979": {
+    "id": 116979,
+    "title": "Chained",
+    "release_date": "2012-10-02",
+    "vote_average": 6.871,
+    "poster_path": "/4A7t5QmUN0joSZMOSUtbFOrbsTU.jpg",
+    "genre_ids": [
+      27,
+      53,
+      18
+    ],
+    "cached_at": "2026-12-21T07:02:37.292797"
+  },
+  "10464": {
+    "id": 10464,
+    "title": "Una moglie per papà",
+    "release_date": "1994-08-12",
+    "vote_average": 6.693,
+    "poster_path": "/iNh3txTUpBkLNYyCBFWVRmYDkCY.jpg",
+    "genre_ids": [
+      35,
+      10749
+    ],
+    "cached_at": "2026-12-21T07:02:37.295094"
+  },
+  "33157": {
+    "id": 33157,
+    "title": "Waterloo",
+    "release_date": "1970-10-26",
+    "vote_average": 7.1,
+    "poster_path": "/zd4SV3qs5Xg7Yl8kqshU2fxTT0D.jpg",
+    "genre_ids": [
+      36,
+      18,
+      10752
+    ],
+    "cached_at": "2026-12-21T07:02:37.298377"
+  },
+  "10403": {
+    "id": 10403,
+    "title": "I protagonisti",
+    "release_date": "1992-05-08",
+    "vote_average": 7.182,
+    "poster_path": "/2hmVSZzVdN68l9yv0olfH0XCHuN.jpg",
+    "genre_ids": [
+      9648,
+      18,
+      53
+    ],
+    "cached_at": "2026-12-21T07:02:37.302705"
+  },
+  "11826": {
+    "id": 11826,
+    "title": "Sexy Beast - L'ultimo colpo della bestia",
+    "release_date": "2001-01-12",
+    "vote_average": 7.003,
+    "poster_path": "/9IiiJDt63NlXlwYu31OourV06L2.jpg",
+    "genre_ids": [
+      80,
+      53,
+      18
+    ],
+    "cached_at": "2026-12-21T07:02:37.307811"
+  },
+  "40982": {
+    "id": 40982,
+    "title": "Pizza Connection",
+    "release_date": "1985-01-25",
+    "vote_average": 5.7,
+    "poster_path": "/mBi46WjJnGGXkpvmqTgie4DeSXz.jpg",
+    "genre_ids": [
+      28,
+      80,
+      18
+    ],
+    "cached_at": "2026-12-21T07:02:37.308930"
+  },
+  "795": {
+    "id": 795,
+    "title": "City of Angels - La città degli angeli",
+    "release_date": "1998-04-10",
+    "vote_average": 6.843,
+    "poster_path": "/4L4Bvv6z5pi5zb3Zv3JhWvAK32N.jpg",
+    "genre_ids": [
+      18,
+      14,
+      10749
+    ],
+    "cached_at": "2026-12-21T07:02:37.310390"
+  },
+  "1117898": {
+    "id": 1117898,
+    "title": "Il gatto col cappello",
+    "release_date": "2026-10-31",
+    "vote_average": 7.058,
+    "poster_path": "/reGVZn7oCOXM5oaOTjV4MZhFwqT.jpg",
+    "genre_ids": [
+      16,
+      14,
+      12,
+      10751,
+      35
+    ],
+    "cached_at": "2026-12-21T07:02:37.321478"
+  },
+  "387592": {
+    "id": 387592,
+    "title": "I primitivi",
+    "release_date": "2018-01-26",
+    "vote_average": 6.1,
+    "poster_path": "/iiBoEWpCuHWyASfjhRlm9CPJCgQ.jpg",
+    "genre_ids": [
+      10751,
+      35,
+      16,
+      12
+    ],
+    "cached_at": "2026-12-21T07:02:37.617203"
   }
 }
