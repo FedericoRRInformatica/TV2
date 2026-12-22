@@ -184047,5 +184047,93 @@
       12
     ],
     "cached_at": "2026-12-21T07:02:37.617203"
+  },
+  "37916": {
+    "id": 37916,
+    "title": "Travolti da un insolito destino nell'azzurro mare d'agosto",
+    "release_date": "1974-12-18",
+    "vote_average": 7.4,
+    "poster_path": "/y52CvcwLWEx6EkgPy8JGeBFCEEn.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749
+    ],
+    "cached_at": "2026-12-22T07:27:31.079784"
+  },
+  "1244531": {
+    "id": 1244531,
+    "title": "Beast of War",
+    "release_date": "2025-08-22",
+    "vote_average": 6.18,
+    "poster_path": "/df6e62HYrLwRjC8Co3pEFFe2n4h.jpg",
+    "genre_ids": [
+      53,
+      28,
+      10752,
+      27
+    ],
+    "cached_at": "2026-12-22T07:27:31.094768"
+  },
+  "43549": {
+    "id": 43549,
+    "title": "The Experiment",
+    "release_date": "2010-07-15",
+    "vote_average": 6.371,
+    "poster_path": "/zy6hJYii2PJfMRoUBlULhfuLsgL.jpg",
+    "genre_ids": [
+      53,
+      18
+    ],
+    "cached_at": "2026-12-22T07:27:31.107530"
+  },
+  "1115982": {
+    "id": 1115982,
+    "title": "Everything's Going to Be Great",
+    "release_date": "2025-06-20",
+    "vote_average": 6.0,
+    "poster_path": "/v64pw0k8FvWb7fvfpWCNj8il8Ei.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "cached_at": "2026-12-22T07:27:31.107544"
+  },
+  "29264": {
+    "id": 29264,
+    "title": "L'angelo sterminatore",
+    "release_date": "1962-05-16",
+    "vote_average": 7.897,
+    "poster_path": "/lnd40fKXSoPzCXwOjOYIMkTFRia.jpg",
+    "genre_ids": [
+      35,
+      18,
+      14
+    ],
+    "cached_at": "2026-12-22T07:27:31.118613"
+  },
+  "12197": {
+    "id": 12197,
+    "title": "Reprise",
+    "release_date": "2006-09-08",
+    "vote_average": 7.128,
+    "poster_path": "/k8QA9slvDGkcN0bGzxebx6LURyq.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-22T07:27:31.123339"
+  },
+  "16342": {
+    "id": 16342,
+    "title": "The Children",
+    "release_date": "2008-12-05",
+    "vote_average": 6.056,
+    "poster_path": "/vTyc2ahe0qq7BVBlPD3L4zAl7WU.jpg",
+    "genre_ids": [
+      27,
+      9648,
+      53
+    ],
+    "cached_at": "2026-12-22T07:27:31.124084"
   }
 }
