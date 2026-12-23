@@ -71533,5 +71533,30 @@
       18
     ],
     "cached_at": "2026-12-22T07:26:17.127653"
+  },
+  "58474": {
+    "id": 58474,
+    "name": "Cosmos - Odissea nello spazio",
+    "original_name": "Cosmos",
+    "first_air_date": "2014-03-09",
+    "vote_average": 8.511,
+    "poster_path": "/5o07ps0QZ0bNoRYxTn9cPdRWlUu.jpg",
+    "genre_ids": [
+      99
+    ],
+    "cached_at": "2026-12-23T06:58:35.480408"
+  },
+  "74569": {
+    "id": 74569,
+    "name": "Sotto Copertura",
+    "original_name": "Sotto Copertura",
+    "first_air_date": "2015-11-02",
+    "vote_average": 6.7,
+    "poster_path": "/u1Nx1nwuLbnaBcvwLz3d4M3Za2T.jpg",
+    "genre_ids": [
+      80,
+      18
+    ],
+    "cached_at": "2026-12-23T06:58:35.526553"
   }
 }
