@@ -184135,5 +184135,54 @@
       53
     ],
     "cached_at": "2026-12-22T07:27:31.124084"
+  },
+  "15601": {
+    "id": 15601,
+    "title": "Scooby-Doo! e il viaggio nel tempo",
+    "release_date": "2001-10-09",
+    "vote_average": 7.265,
+    "poster_path": "/3YN2TfWlKml9ibIkIAeHlSnyTPW.jpg",
+    "genre_ids": [
+      16,
+      12,
+      35
+    ],
+    "cached_at": "2026-12-23T07:00:10.215271"
+  },
+  "81401": {
+    "id": 81401,
+    "title": "Il cavallo di Torino",
+    "release_date": "2011-03-31",
+    "vote_average": 7.561,
+    "poster_path": "/vWs7Q8Yi38xO6A8ffGOZVj5t6uf.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-23T07:00:10.216170"
+  },
+  "9042": {
+    "id": 9042,
+    "title": "Il nascondiglio del diavolo - The cave",
+    "release_date": "2005-08-26",
+    "vote_average": 5.5,
+    "poster_path": "/s58s06SVFSqSGIyAelwwLdn2FT5.jpg",
+    "genre_ids": [
+      28,
+      12,
+      27,
+      53
+    ],
+    "cached_at": "2026-12-23T07:00:10.242476"
+  },
+  "75233": {
+    "id": 75233,
+    "title": "Oslo, 31. august",
+    "release_date": "2011-08-31",
+    "vote_average": 7.482,
+    "poster_path": "/89jwBEQfiCHpNhPBU4hi8F8mzOi.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-23T07:00:10.245285"
   }
 }
