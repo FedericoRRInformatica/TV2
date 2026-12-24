@@ -184184,5 +184184,76 @@
       18
     ],
     "cached_at": "2026-12-23T07:00:10.245285"
+  },
+  "25137": {
+    "id": 25137,
+    "title": "Un alibi perfetto",
+    "release_date": "2009-02-05",
+    "vote_average": 5.713,
+    "poster_path": "/e22WNr4iqxJ568KJ6VHex7pimFc.jpg",
+    "genre_ids": [
+      53
+    ],
+    "cached_at": "2026-12-24T07:13:54.919851"
+  },
+  "11457": {
+    "id": 11457,
+    "title": "L'ultimo sogno",
+    "release_date": "2001-10-25",
+    "vote_average": 7.114,
+    "poster_path": "/dizXuJiiKHPtg2hnbBbCVE75ZO4.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-24T07:13:54.929268"
+  },
+  "1457866": {
+    "id": 1457866,
+    "title": "Le nuove disavventure di Cliff Booth",
+    "release_date": "2026-11-24",
+    "vote_average": 7.4,
+    "poster_path": "/fyVW1LKytl3xWo9T6sz6fXZKC9K.jpg",
+    "genre_ids": [
+      53,
+      35,
+      18
+    ],
+    "cached_at": "2026-12-24T07:13:54.931358"
+  },
+  "863928": {
+    "id": 863928,
+    "title": "La mia ombra è tua",
+    "release_date": "2022-06-29",
+    "vote_average": 5.2,
+    "poster_path": "/1MYSKYx9T7Ns62jo3dZLiCEN9zM.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-24T07:13:54.937661"
+  },
+  "1003596": {
+    "id": 1003596,
+    "title": "Avengers: Doomsday",
+    "release_date": "2026-12-16",
+    "vote_average": 6.616,
+    "poster_path": "/9JbcQUGcuBUEccaPuPyd2TZN7mn.jpg",
+    "genre_ids": [
+      878,
+      28,
+      12
+    ],
+    "cached_at": "2026-12-24T07:13:54.941697"
+  },
+  "13446": {
+    "id": 13446,
+    "title": "Shakespeare a colazione",
+    "release_date": "1987-06-19",
+    "vote_average": 7.225,
+    "poster_path": "/rnnubKV34Xu2tmRI3acBaAsRWF6.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "cached_at": "2026-12-24T07:13:54.946715"
   }
 }
