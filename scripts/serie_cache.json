@@ -71558,5 +71558,32 @@
       18
     ],
     "cached_at": "2026-12-23T06:58:35.526553"
+  },
+  "72705": {
+    "id": 72705,
+    "name": "Spider-Man",
+    "original_name": "Marvel's Spider-Man",
+    "first_air_date": "2017-08-19",
+    "vote_average": 7.467,
+    "poster_path": "/dKdcyyHUR5WTMnrbPdYN5y9xPVp.jpg",
+    "genre_ids": [
+      16,
+      10765,
+      35,
+      10751
+    ],
+    "cached_at": "2026-12-24T07:12:41.351850"
+  },
+  "213550": {
+    "id": 213550,
+    "name": "Goles en contra",
+    "original_name": "Goles en contra",
+    "first_air_date": "2022-11-02",
+    "vote_average": 7.9,
+    "poster_path": "/hl0C8p29Kr6pca17BHbDnFAsAcG.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-24T07:12:41.357267"
   }
 }
