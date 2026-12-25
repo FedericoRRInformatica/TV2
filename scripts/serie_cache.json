@@ -71585,5 +71585,19 @@
       18
     ],
     "cached_at": "2026-12-24T07:12:41.357267"
+  },
+  "286712": {
+    "id": 286712,
+    "name": "Private Eyes: West Coast",
+    "original_name": "Private Eyes West Coast",
+    "first_air_date": "2026-09-30",
+    "vote_average": 5.1,
+    "poster_path": "/6eulJ8STxOjTkIpBMAcJBOPuKOw.jpg",
+    "genre_ids": [
+      80,
+      18,
+      35
+    ],
+    "cached_at": "2026-12-25T07:31:14.180332"
   }
 }
