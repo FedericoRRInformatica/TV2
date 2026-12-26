@@ -184255,5 +184255,66 @@
       18
     ],
     "cached_at": "2026-12-24T07:13:54.946715"
+  },
+  "15393": {
+    "id": 15393,
+    "title": "Brivido nella notte",
+    "release_date": "1971-10-01",
+    "vote_average": 6.573,
+    "poster_path": "/lOJvxLFGB9acewB6cjHciMBd0jl.jpg",
+    "genre_ids": [
+      18,
+      53
+    ],
+    "cached_at": "2026-12-26T07:06:24.246266"
+  },
+  "12491": {
+    "id": 12491,
+    "title": "Accattone",
+    "release_date": "1961-09-25",
+    "vote_average": 7.716,
+    "poster_path": "/bOUBzlCDvC0hOTvT2taJ2ySwMOh.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-26T07:06:24.252210"
+  },
+  "9449": {
+    "id": 9449,
+    "title": "I rubacchiotti",
+    "release_date": "1997-12-05",
+    "vote_average": 6.041,
+    "poster_path": "/8jgEj9ZGWs6CrzfOMIrgbNWLHsp.jpg",
+    "genre_ids": [
+      12,
+      14,
+      28,
+      35,
+      10751
+    ],
+    "cached_at": "2026-12-26T07:06:24.254364"
+  },
+  "58701": {
+    "id": 58701,
+    "title": "I due colonnelli",
+    "release_date": "1963-01-05",
+    "vote_average": 7.5,
+    "poster_path": "/qWRp6sfUQo61ngQ3gAZ1iV1M3At.jpg",
+    "genre_ids": [
+      35
+    ],
+    "cached_at": "2026-12-26T07:06:24.262486"
+  },
+  "84334": {
+    "id": 84334,
+    "title": "Sugar Man",
+    "release_date": "2012-06-30",
+    "vote_average": 7.866,
+    "poster_path": "/gMd0QHTROeIoss1o9KLkUph4gOW.jpg",
+    "genre_ids": [
+      10402,
+      99
+    ],
+    "cached_at": "2026-12-26T07:06:24.267958"
   }
 }
