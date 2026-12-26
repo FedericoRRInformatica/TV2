@@ -71599,5 +71599,18 @@
       35
     ],
     "cached_at": "2026-12-25T07:31:14.180332"
+  },
+  "224377": {
+    "id": 224377,
+    "name": "Harry Potter",
+    "original_name": "Harry Potter",
+    "first_air_date": "2026-12-25",
+    "vote_average": 7.6,
+    "poster_path": "/dwDn8l9U9mmJJPSQUqRRw3WceKz.jpg",
+    "genre_ids": [
+      10765,
+      10759
+    ],
+    "cached_at": "2026-12-26T07:05:09.114683"
   }
 }
