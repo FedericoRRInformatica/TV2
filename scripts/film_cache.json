@@ -184316,5 +184316,91 @@
       99
     ],
     "cached_at": "2026-12-26T07:06:24.267958"
+  },
+  "56831": {
+    "id": 56831,
+    "title": "Sunset Limited",
+    "release_date": "2011-02-12",
+    "vote_average": 7.212,
+    "poster_path": "/8cwqylJVbCfMflcjXQ71CwsXdpf.jpg",
+    "genre_ids": [
+      18,
+      10770
+    ],
+    "cached_at": "2026-12-27T06:58:42.375153"
+  },
+  "17295": {
+    "id": 17295,
+    "title": "La battaglia di Algeri",
+    "release_date": "1966-09-08",
+    "vote_average": 7.914,
+    "poster_path": "/ohqf21dJ8PBFmNLXwNCGAajJ1Tv.jpg",
+    "genre_ids": [
+      18,
+      10752,
+      36
+    ],
+    "cached_at": "2026-12-27T06:58:42.379460"
+  },
+  "1843733": {
+    "id": 1843733,
+    "title": "The Trust: il re, i giovani e un attore",
+    "release_date": "2026-12-26",
+    "vote_average": 7.0,
+    "poster_path": "/bBRNwSaXHGV52oL0JmRvF7HIAQ8.jpg",
+    "genre_ids": [
+      99
+    ],
+    "cached_at": "2026-12-27T06:58:42.384458"
+  },
+  "1562642": {
+    "id": 1562642,
+    "title": "Soldato fantasma",
+    "release_date": "2026-11-04",
+    "vote_average": 7.769,
+    "poster_path": "/iVVaAtCsn9Mky40vxfJaEh3Itj2.jpg",
+    "genre_ids": [
+      28,
+      53
+    ],
+    "cached_at": "2026-12-27T06:58:42.389902"
+  },
+  "199373": {
+    "id": 199373,
+    "title": "Il cacciatore di donne",
+    "release_date": "2013-07-11",
+    "vote_average": 6.257,
+    "poster_path": "/dxByKPse9EhNvwvUiw9y6J3QpWz.jpg",
+    "genre_ids": [
+      53,
+      80
+    ],
+    "cached_at": "2026-12-27T06:58:42.391464"
+  },
+  "581218": {
+    "id": 581218,
+    "title": "熊出没·原始时代",
+    "release_date": "2019-02-05",
+    "vote_average": 7.0,
+    "poster_path": "/ftEgCKA6Um5V3r7UqbeeK41Npzv.jpg",
+    "genre_ids": [
+      16,
+      10751,
+      12,
+      14
+    ],
+    "cached_at": "2026-12-27T06:58:42.392590"
+  },
+  "4291": {
+    "id": 4291,
+    "title": "L'estate di Kikujiro",
+    "release_date": "1999-06-05",
+    "vote_average": 7.5,
+    "poster_path": "/r7k9E7UhXm0hkM92mJ5IcnOO6GS.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "cached_at": "2026-12-27T06:58:42.415452"
   }
 }
