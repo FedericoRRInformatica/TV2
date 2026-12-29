@@ -184586,5 +184586,58 @@
       35
     ],
     "cached_at": "2026-12-28T07:54:30.677988"
+  },
+  "11866": {
+    "id": 11866,
+    "title": "Il volo della fenice",
+    "release_date": "2004-12-17",
+    "vote_average": 6.011,
+    "poster_path": "/7TcGddbd9mwDXxJnnQTn8jUqMmw.jpg",
+    "genre_ids": [
+      28,
+      12,
+      18
+    ],
+    "cached_at": "2026-12-29T08:00:38.949106"
+  },
+  "529216": {
+    "id": 529216,
+    "title": "Durante la tormenta",
+    "release_date": "2018-11-30",
+    "vote_average": 7.449,
+    "poster_path": "/asnozZh17f4Rv9Ro1rETAEEAFOt.jpg",
+    "genre_ids": [
+      53,
+      18,
+      9648,
+      14
+    ],
+    "cached_at": "2026-12-29T08:00:38.964624"
+  },
+  "24100": {
+    "id": 24100,
+    "title": "Il mio amico vampiro",
+    "release_date": "2000-10-13",
+    "vote_average": 6.991,
+    "poster_path": "/mIkYQUSdXSkYRhTl7BF7qLJY2WO.jpg",
+    "genre_ids": [
+      10751,
+      12,
+      35,
+      14
+    ],
+    "cached_at": "2026-12-29T08:00:38.974985"
+  },
+  "199420": {
+    "id": 199420,
+    "title": "Pawn Shop Chronicles",
+    "release_date": "2013-07-12",
+    "vote_average": 5.8,
+    "poster_path": "/1jQUcZ2uWUe2jIxa5efNuMhdhts.jpg",
+    "genre_ids": [
+      28,
+      35
+    ],
+    "cached_at": "2026-12-29T08:00:38.983612"
   }
 }
