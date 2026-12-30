@@ -184639,5 +184639,159 @@
       35
     ],
     "cached_at": "2026-12-29T08:00:38.983612"
+  },
+  "6003": {
+    "id": 6003,
+    "title": "Romeo e Giulietta",
+    "release_date": "1968-04-02",
+    "vote_average": 7.4,
+    "poster_path": "/Ak6nNyLkia5DEFTw4QAeYexWa9r.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "cached_at": "2026-12-30T07:46:26.207503"
+  },
+  "1389765": {
+    "id": 1389765,
+    "title": "Batman: Knightfall Part 2: Knightquest",
+    "release_date": "2026-12-15",
+    "vote_average": 7.826,
+    "poster_path": "/dVQprZjK7IRPcjhFp5awf4PWCCx.jpg",
+    "genre_ids": [
+      16,
+      28,
+      12
+    ],
+    "cached_at": "2026-12-30T07:46:26.207521"
+  },
+  "974397": {
+    "id": 974397,
+    "title": "La famiglia Halloween",
+    "release_date": "2024-04-19",
+    "vote_average": 6.929,
+    "poster_path": "/2iFiv2HDqqWL7xPg9I8QJcezlXL.jpg",
+    "genre_ids": [
+      16,
+      10751,
+      14
+    ],
+    "cached_at": "2026-12-30T07:46:26.207532"
+  },
+  "1388808": {
+    "id": 1388808,
+    "title": "Into the Deep",
+    "release_date": "2025-01-23",
+    "vote_average": 5.833,
+    "poster_path": "/qPvw21Y5pxojLQYDrK4ft5IYLlY.jpg",
+    "genre_ids": [
+      27,
+      28,
+      53
+    ],
+    "cached_at": "2026-12-30T07:46:26.212441"
+  },
+  "21866": {
+    "id": 21866,
+    "title": "Bronco Billy",
+    "release_date": "1980-06-11",
+    "vote_average": 6.3,
+    "poster_path": "/o7AGbE0qgR71ngj0CoI6Tyg4SbK.jpg",
+    "genre_ids": [
+      18,
+      10749,
+      35
+    ],
+    "cached_at": "2026-12-30T07:46:26.225128"
+  },
+  "513692": {
+    "id": 513692,
+    "title": "Raging Fire - Fuoco incrociato",
+    "release_date": "2021-07-28",
+    "vote_average": 7.1,
+    "poster_path": "/lKvGHEiCaYeVbFbQia4Cge7y1gs.jpg",
+    "genre_ids": [
+      28,
+      80,
+      53,
+      12,
+      9648
+    ],
+    "cached_at": "2026-12-30T07:46:26.230034"
+  },
+  "13973": {
+    "id": 13973,
+    "title": "Soffocare",
+    "release_date": "2008-09-26",
+    "vote_average": 6.1,
+    "poster_path": "/bXlRBrSpFQRIlZNXhAvJXek9PFH.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "cached_at": "2026-12-30T07:46:26.243405"
+  },
+  "9433": {
+    "id": 9433,
+    "title": "L'urlo dell'odio",
+    "release_date": "1997-09-06",
+    "vote_average": 6.9,
+    "poster_path": "/tNZIM0yJ6XBaTT0C5fClvf5ZVXk.jpg",
+    "genre_ids": [
+      28,
+      12,
+      18
+    ],
+    "cached_at": "2026-12-30T07:46:26.247687"
+  },
+  "457943": {
+    "id": 457943,
+    "title": "Slaughterhouse spacca",
+    "release_date": "2018-10-31",
+    "vote_average": 5.6,
+    "poster_path": "/t7N0oxto0b1ZctFcq7BU4VxsIYB.jpg",
+    "genre_ids": [
+      35,
+      27,
+      28,
+      14
+    ],
+    "cached_at": "2026-12-30T07:46:26.248934"
+  },
+  "69895": {
+    "id": 69895,
+    "title": "Stefano Quantestorie",
+    "release_date": "1993-05-26",
+    "vote_average": 6.769,
+    "poster_path": "/kzeLDEsTiMi2NdZ6X79fVGBsahk.jpg",
+    "genre_ids": [
+      35
+    ],
+    "cached_at": "2026-12-30T07:46:26.250672"
+  },
+  "41505": {
+    "id": 41505,
+    "title": "Shelter - Identità paranormali",
+    "release_date": "2010-03-27",
+    "vote_average": 6.007,
+    "poster_path": "/bg5etfopYtaDxroWC4gwe79afuF.jpg",
+    "genre_ids": [
+      27,
+      9648,
+      53
+    ],
+    "cached_at": "2026-12-30T07:46:26.252074"
+  },
+  "9709": {
+    "id": 9709,
+    "title": "My Summer of Love",
+    "release_date": "2004-10-22",
+    "vote_average": 6.156,
+    "poster_path": "/pI6oCgw8eAdS3pIINrrNLCEeG2Z.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "cached_at": "2026-12-30T07:46:26.253039"
   }
 }
