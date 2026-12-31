@@ -71651,5 +71651,19 @@
       99
     ],
     "cached_at": "2026-12-30T07:45:14.210893"
+  },
+  "19566": {
+    "id": 19566,
+    "name": "Dune - Il destino dell'universo",
+    "original_name": "Frank Herbert's Dune",
+    "first_air_date": "2000-12-03",
+    "vote_average": 6.78,
+    "poster_path": "/iIf5XeuuBKPtG6H7MfWLirbJGrQ.jpg",
+    "genre_ids": [
+      10765,
+      10759,
+      18
+    ],
+    "cached_at": "2026-12-31T07:48:23.168199"
   }
 }
