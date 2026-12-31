@@ -184793,5 +184793,42 @@
       10749
     ],
     "cached_at": "2026-12-30T07:46:26.253039"
+  },
+  "1219472": {
+    "id": 1219472,
+    "title": "Agrodolce",
+    "release_date": "2021-11-29",
+    "vote_average": 10.0,
+    "poster_path": "/1L1t0xEolGRCQ9bggQIhnWdZ3kh.jpg",
+    "genre_ids": [
+      18
+    ],
+    "cached_at": "2026-12-31T07:49:44.652265"
+  },
+  "360365": {
+    "id": 360365,
+    "title": "Tini: La nuova vita di Violetta",
+    "release_date": "2016-05-04",
+    "vote_average": 7.305,
+    "poster_path": "/zjH4uWn4nNI397BaSw73ZeCrWdY.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10402
+    ],
+    "cached_at": "2026-12-31T07:49:44.653290"
+  },
+  "995012": {
+    "id": 995012,
+    "title": "L'insegnante",
+    "release_date": "2023-03-24",
+    "vote_average": 6.034,
+    "poster_path": "/oRcTMTYlhNlBbF1SJ3sFnce3tzo.jpg",
+    "genre_ids": [
+      9648,
+      53,
+      28
+    ],
+    "cached_at": "2026-12-31T07:49:44.668825"
   }
 }
