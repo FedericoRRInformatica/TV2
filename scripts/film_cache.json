@@ -184830,5 +184830,106 @@
       28
     ],
     "cached_at": "2026-12-31T07:49:44.668825"
+  },
+  "467012": {
+    "id": 467012,
+    "title": "Satan's Slaves",
+    "release_date": "2017-09-28",
+    "vote_average": 6.7,
+    "poster_path": "/xTWgncjZOrMmSjaEwA3DLOxaqf0.jpg",
+    "genre_ids": [
+      27,
+      9648
+    ],
+    "cached_at": "2027-01-01T08:00:02.817586"
+  },
+  "48761": {
+    "id": 48761,
+    "title": "Attenti a quei tre",
+    "release_date": "2002-01-25",
+    "vote_average": 5.661,
+    "poster_path": "/5CbTsKHFIEjLNqyain6UmtI4wEQ.jpg",
+    "genre_ids": [
+      28,
+      10751,
+      12,
+      80
+    ],
+    "cached_at": "2027-01-01T08:00:02.833897"
+  },
+  "1228834": {
+    "id": 1228834,
+    "title": "The Fix",
+    "release_date": "2026-09-10",
+    "vote_average": 5.8,
+    "poster_path": "/jlP8XDjZN89GrpM3je5Uf8Grqx8.jpg",
+    "genre_ids": [
+      28,
+      53
+    ],
+    "cached_at": "2027-01-01T08:00:02.836542"
+  },
+  "41827": {
+    "id": 41827,
+    "title": "Red White & Blue",
+    "release_date": "2010-10-08",
+    "vote_average": 6.242,
+    "poster_path": "/fFGoaLCD089W8eT4Qmi9eSmqDim.jpg",
+    "genre_ids": [
+      18,
+      53,
+      27
+    ],
+    "cached_at": "2027-01-01T08:00:02.846239"
+  },
+  "23619": {
+    "id": 23619,
+    "title": "Si può fare",
+    "release_date": "2008-10-31",
+    "vote_average": 7.2,
+    "poster_path": "/9swsCI5wffx0OKkNrepXUDMCPQ8.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "cached_at": "2027-01-01T08:00:02.852552"
+  },
+  "48395": {
+    "id": 48395,
+    "title": "Trasporto eccezionale - Un racconto di Natale",
+    "release_date": "2010-12-03",
+    "vote_average": 6.227,
+    "poster_path": "/mjjpklxQ5b6OalmiDmpiIUTccPM.jpg",
+    "genre_ids": [
+      14,
+      27
+    ],
+    "cached_at": "2027-01-01T08:00:02.857059"
+  },
+  "461928": {
+    "id": 461928,
+    "title": "Anna and the Apocalypse",
+    "release_date": "2018-11-30",
+    "vote_average": 5.983,
+    "poster_path": "/36HmDXMzeLpTPEhjEbpzI3Kv4Vk.jpg",
+    "genre_ids": [
+      27,
+      35,
+      14
+    ],
+    "cached_at": "2027-01-01T08:00:02.903462"
+  },
+  "395119": {
+    "id": 395119,
+    "title": "Fashionista",
+    "release_date": "2016-09-22",
+    "vote_average": 4.6,
+    "poster_path": "/yRwjPyE4dj2vHsjMgMzfvptzxkG.jpg",
+    "genre_ids": [
+      9648,
+      18,
+      53
+    ],
+    "cached_at": "2027-01-01T08:00:02.919166"
   }
 }
