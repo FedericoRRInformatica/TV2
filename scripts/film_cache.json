@@ -184931,5 +184931,147 @@
       53
     ],
     "cached_at": "2027-01-01T08:00:02.919166"
+  },
+  "80373": {
+    "id": 80373,
+    "title": "Totò contro il pirata nero",
+    "release_date": "1964-03-27",
+    "vote_average": 6.4,
+    "poster_path": "/v2Dyey4ZHf4lWWsrTeCdhG4AE1j.jpg",
+    "genre_ids": [
+      35
+    ],
+    "cached_at": "2027-01-02T07:39:13.308536"
+  },
+  "78328": {
+    "id": 78328,
+    "title": "Opopomoz",
+    "release_date": "2003-12-05",
+    "vote_average": 7.0,
+    "poster_path": "/1eYwf1H0XtQn1GpnBnOqCQQuf70.jpg",
+    "genre_ids": [
+      16,
+      10751
+    ],
+    "cached_at": "2027-01-02T07:39:13.311996"
+  },
+  "1092899": {
+    "id": 1092899,
+    "title": "The Siege - L'assedio",
+    "release_date": "2023-03-10",
+    "vote_average": 5.7,
+    "poster_path": "/hVh4hMzkXNLnScudbid6hDvjMPk.jpg",
+    "genre_ids": [
+      28,
+      53
+    ],
+    "cached_at": "2027-01-02T07:39:13.313157"
+  },
+  "14609": {
+    "id": 14609,
+    "title": "Ultimate Avengers - Il Film",
+    "release_date": "2006-02-21",
+    "vote_average": 6.9,
+    "poster_path": "/6Ab2rEg85Gzd0OuuTElkDadljNe.jpg",
+    "genre_ids": [
+      28,
+      16,
+      10751,
+      12,
+      878
+    ],
+    "cached_at": "2027-01-02T07:39:13.320658"
+  },
+  "11863": {
+    "id": 11863,
+    "title": "Jade",
+    "release_date": "1995-10-11",
+    "vote_average": 5.498,
+    "poster_path": "/8KWiZKDYpAgh8n27lanvTuDquyX.jpg",
+    "genre_ids": [
+      53,
+      80,
+      9648
+    ],
+    "cached_at": "2027-01-02T07:39:13.321890"
+  },
+  "39312": {
+    "id": 39312,
+    "title": "Restrepo - Inferno in Afghanistan",
+    "release_date": "2010-06-25",
+    "vote_average": 7.23,
+    "poster_path": "/wpVnwOrIonLF7S0lsnYPw2DelAZ.jpg",
+    "genre_ids": [
+      10752,
+      99
+    ],
+    "cached_at": "2027-01-02T07:39:13.327107"
+  },
+  "30675": {
+    "id": 30675,
+    "title": "Planet Hulk",
+    "release_date": "2010-02-02",
+    "vote_average": 7.1,
+    "poster_path": "/5wCzY3sAs6zHIzzHIcTKN2g0pu8.jpg",
+    "genre_ids": [
+      878,
+      16,
+      28
+    ],
+    "cached_at": "2027-01-02T07:39:13.328829"
+  },
+  "14139": {
+    "id": 14139,
+    "title": "Timecrimes",
+    "release_date": "2007-11-01",
+    "vote_average": 7.017,
+    "poster_path": "/y16Hbuv4CfR7lcOAY2B0GnLLWsO.jpg",
+    "genre_ids": [
+      878,
+      53
+    ],
+    "cached_at": "2027-01-02T07:39:13.332228"
+  },
+  "28041": {
+    "id": 28041,
+    "title": "La ragazza che sapeva troppo",
+    "release_date": "1963-02-10",
+    "vote_average": 6.898,
+    "poster_path": "/8rYjp6BEuwePd3YDi8YqQ2hAP0U.jpg",
+    "genre_ids": [
+      27,
+      53,
+      9648
+    ],
+    "cached_at": "2027-01-02T07:39:13.333157"
+  },
+  "20558": {
+    "id": 20558,
+    "title": "Scooby-Doo! e la mummia maledetta",
+    "release_date": "2005-05-13",
+    "vote_average": 7.402,
+    "poster_path": "/m5ExdD4nFdPXmfoFpqfmOJ9cfzQ.jpg",
+    "genre_ids": [
+      9648,
+      16,
+      10751,
+      12,
+      35,
+      14
+    ],
+    "cached_at": "2027-01-02T07:39:13.411074"
+  },
+  "77029": {
+    "id": 77029,
+    "title": "La morte cammina con i tacchi alti",
+    "release_date": "1971-11-30",
+    "vote_average": 6.5,
+    "poster_path": "/sezmVFpAja6v7gReiru4f71BRhl.jpg",
+    "genre_ids": [
+      9648,
+      53,
+      27
+    ],
+    "cached_at": "2027-01-02T07:39:13.436269"
   }
 }
